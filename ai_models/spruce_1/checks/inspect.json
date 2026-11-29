@@ -1,43 +1,43 @@
 {
  "objects": [
   {
-   "name": "tripo_53b7f3a3_5017_496d_bd37_c19fce50af24",
-   "vertices": 13206,
-   "welded_vertices": 4725,
-   "faces": 8637,
-   "triangles": 8637,
+   "name": "tripo_406da776_41cc_4e10_9fef_79e802bb219b",
+   "vertices": 52739,
+   "welded_vertices": 23223,
+   "faces": 36958,
+   "triangles": 36958,
    "uv_layers": [
     "UVMap"
    ],
    "materials": [
-    "tripo_53b7f3a3_5017_496d_bd37_c19fce50af24"
+    "tripo_406da776_41cc_4e10_9fef_79e802bb219b"
    ],
-   "shells": 127,
+   "shells": 321,
    "biggest_shells": [
-    772,
-    158,
-    68,
-    65,
-    54,
-    40,
-    38,
-    37
+    697,
+    411,
+    332,
+    328,
+    234,
+    230,
+    228,
+    215
    ],
-   "open_edges": 798,
-   "non_manifold_edges": 612
+   "open_edges": 10710,
+   "non_manifold_edges": 761
   }
  ],
  "materials": [
   {
-   "name": "tripo_53b7f3a3_5017_496d_bd37_c19fce50af24",
+   "name": "tripo_406da776_41cc_4e10_9fef_79e802bb219b",
    "maps": {
-    "Base Color": "1e3756e4-90cc-4f71-9fec-0e2ee9e605c9_basecolor"
+    "Base Color": "evergreen_tree_3d_model_basecolor"
    }
   }
  ],
  "images": [
   {
-   "name": "1e3756e4-90cc-4f71-9fec-0e2ee9e605c9_basecolor",
+   "name": "evergreen_tree_3d_model_basecolor",
    "size": [
     8192,
     8192
@@ -46,13 +46,13 @@
   }
  ],
  "size_m": [
-  0.504,
-  0.519,
+  0.501,
+  0.501,
   1.0
  ],
  "min": [
-  -0.252,
-  -0.26,
+  -0.25,
+  -0.25,
   -0.0
  ],
  "armatures": [],

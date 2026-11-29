@@ -1,0 +1,10 @@
+{
+ "kind": "tree",
+ "about": "A tall, narrow Norway spruce from Tripo, an old forest giant (Moti, 2026-11-29, 'coniferous tree 3d model', from the variant prompt: a slim columnar crown on the upper two thirds, the lower trunk bare with dead broken stubs, a root flare). One mesh of 45,404 triangles, colour 8192 only. 26 m tall, chosen (it stands over the grown spruces; placed at 0.8 to 1.15 of it).",
+ "height": 26,
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.92,
+ "lods": [0.4],
+ "lods_about": "LOD1 alone: at 12% the branch slabs fall apart into scraps (checks of 2026-11-29); the far level comes with far cards."
+}

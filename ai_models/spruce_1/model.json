@@ -1,10 +1,10 @@
 {
  "kind": "tree",
- "about": "A Norway spruce from Tripo (Moti, 2026-11-29: the first tree of the new northern land; from his picture of a single spruce, the whole tree, flat grey ground, soft even light). Tripo's FBX: one mesh of 8,637 triangles in clear tiers of solid painted branch slabs, colour 8192 only. 18 m tall, chosen (a grown spruce; placed at 0.7 to 1.2 of it). Seen in Forge's Overcast fog it reads as a spruce forest at mid and far distance; up close the slabs show.",
+ "about": "A Norway spruce from Tripo (Moti, 2026-11-29: the first tree of the new northern land; from his picture of a single spruce, the whole tree, flat grey ground, soft even light). Made again the same morning ('evergreen tree 3d model', his first try had a mistake in it: a low 8,637-triangle mesh): one mesh of 36,958 triangles in clear tiers of painted branch slabs with needle tips, colour 8192 only. 18 m tall, chosen (a grown spruce; placed at 0.7 to 1.2 of it). Seen in Forge's Overcast fog it reads as a spruce forest at mid and far distance; up close the slabs show.",
  "height": 18,
- "triangles": 9000,
+ "triangles": 12000,
  "bake_size": 2048,
  "roughness": 0.92,
  "lods": [0.4],
- "lods_about": "LOD1 alone (3,454 triangles): at 12% the branch slabs fell apart into scraps (2,103, checks of 2026-11-29); the far level comes with far cards."
+ "lods_about": "LOD1 alone: at 12% the branch slabs fall apart into scraps (checks of 2026-11-29); the far level comes with far cards."
 }

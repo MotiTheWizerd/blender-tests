@@ -1,0 +1,12 @@
+{
+ "kind": "tree",
+ "about": "A young spruce from Tripo (Moti, 2026-11-29, 'evergreen spruce tree 3d model', from the young-spruce variant prompt): airier and lighter green than asked, thin drooping branches with needle clumps reaching near the ground, roots spread at its foot. One mesh of 39,890 triangles, colour 8192 only. 4 m tall, chosen (undergrowth beside the grown spruces; placed at 0.6 to 1.3 of it).",
+ "height": 4,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "roughness": 0.92,
+ "trunk_radius": 0.08,
+ "trunk_about": "Its roots spread over the ground where the trunk is measured (2-6% up is 8-24 cm on a 4 m tree), which made a 0.73 m column; the stem is about 8 cm, seen in the renders.",
+ "lods": [0.4],
+ "lods_about": "LOD1 alone: at 12% the branch slabs fall apart into scraps (checks of 2026-11-29); the far level comes with far cards."
+}
