@@ -19,6 +19,13 @@ are slabs of its height cut at `"hulls"`, none for one hull). `python ai_models/
 which. Models so far: `dragon` (creature, 12 m), `grass_house` (building, a Viking longhouse, 16 m: sized by its door,
 0.125 model units tall for a 2 m door).
 
+A **tree** (`"kind": "tree"`; `spruce_1`, 2026-11-29) runs a building's steps, but is sized by its `"height"` (m) and
+its one collider is a column round its trunk (as thick as the trunk 2-6% up, `"trunk_radius"` over it; up to
+`"trunk"` of the height, default 0.6, tapering to half), so what walks into it stops at the trunk and passes under
+the branches. Any model may say `"roughness"` (and `"metallic"`) to set its surface over the AI's map (a tree's
+needles matte: 0.92), and `"lods"`, the shares of its coarser levels (default `[0.4, 0.12]`; Tripo's branch slabs
+break apart below about a third, so the spruce keeps `[0.4]` until the far level comes as cards).
+
 Each model's folder holds three things (`place.py` says where, for every script):
 
 | Where | What | In git |
@@ -40,7 +47,8 @@ the first SSH of a session), `~/backups/ai_models/<name>/` with its `landmarks.j
 
 - tripo3d.ai Studio, image to model, **H3.1, 4K PBR** (the dragon: `picture-2.png`, 55 credits).
 - Export needs a paid plan (the free plan's Export opens the upgrade page). Pro: 3,000 credits a month.
-- Export **GLB, 4K textures**, saved as `<name>/source_tripo.glb` (the dragon: 67 MB).
+- Export **GLB, 4K textures**, saved as `<name>/source_tripo.glb` (the dragon: 67 MB). An **FBX** export (its maps
+  beside it in `<file>.fbm/`) becomes that GLB by `fbx_to_glb.py -- <name> <file.fbx>` (step 0b), the maps packed in.
 - **The source picture is part of the recipe**: the pose decides what can be rigged. Legs apart, wings spread, tail
   free, and **the mouth slightly open**, teeth showing: Tripo then models the inside, and a jaw bone can close it. A
   closed mouth has nothing inside (the dragon), so it can't roar without a mouth built by hand.

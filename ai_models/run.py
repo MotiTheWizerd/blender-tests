@@ -20,14 +20,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BLENDER = os.environ.get("BLENDER", r"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe")
 # (step, script, the kinds it is for, its extra arguments from model.json after the name)
 STEPS = [
-    # "still": a creature standing as it was made, no rig (the ravens); exported as a building is
-    ("inspect", "inspect.py", ("creature", "building", "still"), lambda spec: []),
+    # "still": a creature standing as it was made, no rig (the ravens); exported as a building is.
+    # "tree": as a still, sized by its "height", its one collider round the trunk (export.py)
+    ("inspect", "inspect.py", ("creature", "building", "still", "tree"), lambda spec: []),
     # model.json "bake_size" (optional; absent: reduce.py's 4096): a smaller normal bake when memory is short
-    ("reduce", "reduce.py", ("creature", "building", "still"),
+    ("reduce", "reduce.py", ("creature", "building", "still", "tree"),
      lambda spec: [str(spec.get("triangles", 40000))] + ([str(spec["bake_size"])] if "bake_size" in spec else [])),
     ("rig", "rig.py", ("creature",), lambda spec: []),
-    ("export", "export.py", ("creature", "building", "still"), lambda spec: [str(spec.get("length", 12))]),
-    ("check_export", "check_export.py", ("creature", "building", "still"), lambda spec: []),
+    ("export", "export.py", ("creature", "building", "still", "tree"), lambda spec: [str(spec.get("length", 12))]),
+    ("check_export", "check_export.py", ("creature", "building", "still", "tree"), lambda spec: []),
     ("animate", "animate.py", ("creature",), lambda spec: []),
 ]
 # The lines each step prints that say how it went.

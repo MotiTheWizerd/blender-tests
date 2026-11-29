@@ -1,6 +1,9 @@
 """Step 4: the files Forge's model contract wants, so it stands in the world (a still model; Forge has no moving
 creatures yet). A creature's colliders follow its skeleton's regions; a building's (model.json "kind": "building",
-read from build/<name>_low.blend, no rig) are slabs of its height cut at its "hulls".
+read from build/<name>_low.blend, no rig) are slabs of its height cut at its "hulls"; a tree's ("kind": "tree", read
+as a building is, sized by its "height" in metres rather than its length) is one tapered column round its trunk, so
+what walks into a tree stops at the trunk and passes under the branches. model.json "roughness" (and "metallic")
+says how the surface takes the light over the AI's own map: a tree's needles matte.
 
     blender -b --factory-startup -P export.py -- dragon [length=12]
 
@@ -27,7 +30,9 @@ Title = C.title
 OUT = C.build("forge", Title)
 os.makedirs(OUT, exist_ok=True)
 MAPS = 2048
-LODS = (0.4, 0.12)
+# The coarser levels, each a share of the reduced mesh; model.json "lods" says otherwise (a tree's branch slabs break
+# apart below about a third, so it keeps LOD1 alone until it has far cards).
+LODS = tuple(C.spec.get("lods", (0.4, 0.12)))
 # Which bones make each collider: a region is the vertices whose strongest bone starts with one of its prefixes.
 REGIONS = {
     "Body": ["spine_"], "Neck": ["neck_"], "Head": ["head_"],
@@ -37,22 +42,36 @@ REGIONS = {
     "WingL": ["wing_*.L", "finger"], "WingR": ["wing_*.R", "finger"],
 }
 
-# "still" (a creature standing as it was made, no rig: the ravens) takes the building's path.
-BUILDING = C.spec.get("kind") in ("building", "still")
+# "still" (a creature standing as it was made, no rig: the ravens) and "tree" take the building's path.
+TREE = C.spec.get("kind") == "tree"
+BUILDING = C.spec.get("kind") in ("building", "still", "tree")
 bpy.ops.wm.open_mainfile(filepath=C.blend("low" if BUILDING else "rig"))
 scene = bpy.context.scene
 body = next(o for o in scene.objects if o.type == "MESH")
 mesh = body.data.copy()
 mesh.transform(body.matrix_world)          # (model.json "turn" was applied by reduce.py)
 
-# Size and pivot: `length` along Y (front to back), the lowest point on the pivot, the footprint centred on it.
+# Size and pivot: `length` along Y (front to back), a tree's "height" along Z, the lowest point on the pivot, the
+# footprint centred on it.
 co = np.empty(len(mesh.vertices) * 3); mesh.vertices.foreach_get("co", co); co = co.reshape(-1, 3)
-k = LENGTH / (co[:, 1].max() - co[:, 1].min())
+k = C.spec["height"] / (co[:, 2].max() - co[:, 2].min()) if TREE else LENGTH / (co[:, 1].max() - co[:, 1].min())
 centre = (co.min(0) + co.max(0)) / 2
 mesh.transform(Matrix.Scale(k, 4) @ Matrix.Translation((-centre[0], -centre[1], -co[:, 2].min())))
 mesh.update()
 
-if BUILDING:
+if TREE:
+    # One column round the trunk, as thick as the trunk is just above its root flare (the median reach of what stands
+    # 2-6% up, so a low branch tip can't swell it; model.json "trunk_radius" in metres over it), up to "trunk" of the
+    # height (default 0.6: well into the crown, where nothing walks), tapering to half.
+    placed = np.empty(len(mesh.vertices) * 3); mesh.vertices.foreach_get("co", placed); placed = placed.reshape(-1, 3)
+    height = placed[:, 2].max()
+    band = placed[(placed[:, 2] > 0.02 * height) & (placed[:, 2] < 0.06 * height)]
+    axis = band[:, :2].mean(0) if len(band) else np.zeros(2)
+    radius = C.spec.get("trunk_radius") or (float(np.median(np.linalg.norm(band[:, :2] - axis, axis=1))) if len(band) else 0.02 * height)
+    top = C.spec.get("trunk", 0.6) * height
+    ring = [(np.cos(a), np.sin(a)) for a in np.linspace(0.0, 2.0 * np.pi, 12, endpoint=False)]
+    points = {"Trunk": [Vector((axis[0] + c * r, axis[1] + s * r, z)) for z, r in ((0.0, radius), (top, radius * 0.5)) for c, s in ring]}
+elif BUILDING:
     # A building has no skeleton: its hulls are slabs of its height, cut at model.json's "hulls" (fractions of the
     # height, bottom up); none, one hull (a longhouse is near enough an A-frame prism).
     height = (co[:, 2].max() - co[:, 2].min()) * k
@@ -143,8 +162,19 @@ def save(array, label, alpha, colour):
     settings.compression, settings.quality = 100, 92
     image.save_render(os.path.join(OUT, label + (".jpg" if colour else ".png")), scene=scene)
 save(pixels(image_in("Base Color")), f"{Title}_BaseColor", alpha=False, colour=True)
-save(pixels(image_in("Normal")), f"{Title}_Normal", alpha=False, colour=False)
-rm = pixels(image_in("Roughness"))
+bsdf = next(n for n in material.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+if bsdf.inputs["Normal"].is_linked:
+    save(pixels(image_in("Normal")), f"{Title}_Normal", alpha=False, colour=False)
+if "roughness" in C.spec:   # model.json says how the surface takes the light, over the AI's own (a tree's needles: matte)
+    rm = np.zeros((MAPS, MAPS, 4), np.float32)
+    rm[..., 1] = C.spec["roughness"]
+    rm[..., 2] = C.spec.get("metallic", 0.0)
+elif bsdf.inputs["Roughness"].is_linked:
+    rm = pixels(image_in("Roughness"))
+else:   # no rm map (raven_cloak came with colour and normal only): the material's own roughness and metal, flat
+    rm = np.zeros((MAPS, MAPS, 4), np.float32)
+    rm[..., 1] = bsdf.inputs["Roughness"].default_value
+    rm[..., 2] = bsdf.inputs["Metallic"].default_value
 ms = np.zeros_like(rm); ms[..., 0] = rm[..., 2]; ms[..., 3] = 1.0 - rm[..., 1]
 save(ms, f"{Title}_MetallicSmoothness", alpha=True, colour=False)
 
