@@ -1,0 +1,7 @@
+{
+ "kind": "rock",
+ "about": "A layered mound of rock from Tripo (Moti, 2026-12-01, 'natural rock 3d model', a shape alone: no colour, no UVs): a rounded boulder in tilted layers, worn smooth on one side and broken into steps on the other, small stones beside it. 55,187 triangles in 5 shells, open underneath (1,501 edges), closed here. 1.8 m tall, chosen (4.4 m across; placed at half to twice that).",
+ "height": 1.8,
+ "triangles": 6000,
+ "bake_size": 2048
+}

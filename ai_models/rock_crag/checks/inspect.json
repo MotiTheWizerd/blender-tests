@@ -1,0 +1,41 @@
+{
+ "objects": [
+  {
+   "name": "e5b6cdaa_1bdf_4749_8bc0_9cdd237c842b",
+   "vertices": 28596,
+   "welded_vertices": 28510,
+   "faces": 56270,
+   "triangles": 56270,
+   "uv_layers": [],
+   "materials": [
+    "e5b6cdaa_1bdf_4749_8bc0_9cdd237c842b"
+   ],
+   "shells": 2,
+   "biggest_shells": [
+    28245,
+    265
+   ],
+   "open_edges": 1049,
+   "non_manifold_edges": 51
+  }
+ ],
+ "materials": [
+  {
+   "name": "e5b6cdaa_1bdf_4749_8bc0_9cdd237c842b",
+   "maps": {}
+  }
+ ],
+ "images": [],
+ "size_m": [
+  1.0,
+  0.98,
+  0.522
+ ],
+ "min": [
+  -0.5,
+  -0.49,
+  -0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 4.417,
+ "size_m": [
+  4.42,
+  4.13,
+  1.8
+ ],
+ "triangles": {
+  "RockMound_LOD0": 6000,
+  "RockMound_LOD1": 2400,
+  "RockMound_LOD2": 720
+ },
+ "colliders": {
+  "RockMound_Body_COL": 238
+ }
+}

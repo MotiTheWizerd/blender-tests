@@ -13,7 +13,7 @@ python ai_models/run.py dragon --from rig      # after editing dragon/landmarks.
 python ai_models/run.py dragon --only animate  # after editing a clip in animate.py
 ```
 
-Two kinds, said by each model's `model.json` ("kind", "length" in metres front to back, "triangles"):
+The kinds, said by each model's `model.json` ("kind", "length" in metres front to back, "triangles"):
 **creature** (every step) and **building** (inspect, reduce, export, check_export: no rig, no clips; its colliders
 are slabs of its height cut at `"hulls"`, none for one hull). `python ai_models/run.py --steps` lists which runs for
 which. Models so far: `dragon` (creature, 12 m), `grass_house` (building, a Viking longhouse, 16 m: sized by its door,
@@ -36,6 +36,17 @@ is part of its skin and stays. Its own
 measures in place of `true`: `{"wide": 0, "low": 0.07}` drops every shell ending in the lowest 7% (`spruce_4`: the patch
 and the tufts of grass at a tree's foot). Thin leaves break up early when reduced: look at `export_lods.jpg` and set
 `"lods"` (the bush `[0.4]`, the fern `[0.6]`). A log that came lying askew is turned along Y by `"turn"` (its long axis by PCA).
+
+A **rock** (`"kind": "rock"`; `rock_crag`, `rock_mound`, 2026-12-01) is a still that is a shape alone: Moti's rule
+for rocks is a few meshes, turned, sized and re-skinned, never a model for each rock, so the AI's model comes with
+no colour and no UVs, and Forge's one rock material (`Forge/Rock`) gives every rock its grain and its moss by where
+its surface lies. reduce.py **closes** it (model.json `"close"`, a rock's default: the AI leaves a rock that stood on
+the ground open underneath; every open rim gets a vertex at its middle and a triangle from each of its edges, since
+Blender's own hole filler gave up on rims that touch themselves; `reduce.json` "closed" counts the rims and what is
+still open, a few dozen edges at vertices three rims share), reduces it, **unwraps** the reduced mesh and bakes its
+normal map, the one map it has. export.py writes `<Name>.fbx`, `<Name>_Normal.png` and a `<Name>.json` saying
+`"rock": true`: no colour, no surface map. Sized by `"height"`; one hull. A rock made closed all round (no flat
+underside) can be turned any way up and sunk into the land: worth more than one cut flat.
 
 **Wind** (`"wind": {"bend": metres, "flutter": metres}`; `wind.py`, 2026-12-01): how far a plant's top leans and its
 tips bob in a fresh breeze (6 m/s, Forge's reference wind), painted into every level's vertices as a colour (the

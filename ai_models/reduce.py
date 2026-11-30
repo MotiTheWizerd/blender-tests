@@ -50,6 +50,36 @@ high.name = high.data.name = Title + "_High"
 
 bm = bmesh.new(); bm.from_mesh(high.data)
 bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
+# A rock ("kind": "rock") is a shape alone: Forge's one rock material gives every rock its colour and grain by where
+# its surface lies, so the AI's model comes without maps or UVs, and only its shape's detail is kept, baked into a
+# normal map on UVs made here. It is closed first (model.json "close", a rock's default): the AI leaves a rock that
+# stood on the ground open underneath, and a rock is turned any way up and sunk into the land, so every open rim is
+# filled: each rim (the open edges that touch) gets a vertex at its middle and a triangle from every one of its edges
+# to it, wound against the face the edge has, so the fill faces out as its neighbours do. (Blender's own hole filler
+# gave up on a rim that touches itself: it left half of rock_crag's open.)
+ROCK = C.spec.get("kind") == "rock"
+if C.spec.get("close", ROCK):
+    open_edges = [e for e in bm.edges if e.is_boundary]
+    rims, seen = [], set()
+    for start in open_edges:
+        if start in seen:
+            continue
+        rim, stack = [], [start]
+        seen.add(start)
+        while stack:
+            edge = stack.pop(); rim.append(edge)
+            for v in edge.verts:
+                for other in v.link_edges:
+                    if other.is_boundary and other not in seen:
+                        seen.add(other); stack.append(other)
+        rims.append(rim)
+    for rim in rims:
+        corners = {v for e in rim for v in e.verts}
+        middle = bm.verts.new(sum((v.co for v in corners), Vector()) / len(corners))
+        for edge in rim:
+            loop = edge.link_loops[0]                      # its one face runs loop.vert -> loop.link_loop_next.vert
+            bm.faces.new((loop.link_loop_next.vert, loop.vert, middle))
+    report["closed"] = {"open_edges": len(open_edges), "rims": len(rims), "still_open": sum(1 for e in bm.edges if e.is_boundary)}
 # model.json "drop_ground" (optional, true): the AI stands a plant on a disc of soil of its own, which would lie on
 # Forge's ground as a patch of another colour. The disc is a shell apart from the plant's: one as wide as most of the
 # footprint (GROUND's "wide" share of it, both ways) that ends low (under its "low" share of the height). It goes, and the plant
@@ -141,7 +171,9 @@ report["triangles"] = sum(len(f.vertices) - 2 for f in low.data.polygons)
 # instead (woman_1: 200 faces turned against the surface, dark slivers in the light), and no choice of one island per
 # face can map a face that truly lies across a seam. Unwrapped, the reduced mesh's own islands follow its own faces,
 # and its colour is baked from the full mesh as its normals are (below), so nothing can smear.
-UNWRAP = bool(C.spec.get("sliced") or C.spec.get("unwrap"))
+UNWRAP = bool(C.spec.get("sliced") or C.spec.get("unwrap", ROCK))
+# A model the AI gave no colour (a rock) has none to bake: its unwrapped mesh carries its normals alone.
+COLOURED = next(n for n in material.node_tree.nodes if n.type == "BSDF_PRINCIPLED").inputs["Base Color"].is_linked
 if UNWRAP:
     if any("_rm" in name for name in images):
         raise SystemExit("REDUCE unwrap: this model has a roughness/metal map, which isn't baked yet")
@@ -189,7 +221,7 @@ bake.normal_space = "TANGENT"
 bpy.ops.object.select_all(action="DESELECT")
 high.select_set(True); low.select_set(True)
 bpy.context.view_layer.objects.active = low
-if UNWRAP:
+if UNWRAP and COLOURED:
     # The colour, as the full mesh shows it, at its atlas's size: the base colour alone (no light), margin round the
     # islands for the mipmaps. It replaces the AI's map as <Title>_BaseColor and on the reduced material.
     colour_node = next(n for n in low_mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED").inputs["Base Color"].links[0].from_node

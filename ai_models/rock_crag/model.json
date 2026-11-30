@@ -1,0 +1,7 @@
+{
+ "kind": "rock",
+ "about": "A craggy outcrop from Tripo (Moti, 2026-12-01, 'rock boulder 3d model', a shape alone: no colour, no UVs): a cluster of fractured blocks, split along joints, one tall broken face. 56,270 triangles in 2 shells, open underneath (1,048 edges), closed here. The first of the rock kit: a few shapes, turned, scaled and drawn by Forge's one rock material. 2.5 m tall, chosen (4.8 m across; placed at half to twice that).",
+ "height": 2.5,
+ "triangles": 6000,
+ "bake_size": 2048
+}

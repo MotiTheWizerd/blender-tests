@@ -22,13 +22,14 @@ BLENDER = os.environ.get("BLENDER", r"C:\Program Files\Blender Foundation\Blende
 STEPS = [
     # "still": a creature standing as it was made, no rig (the ravens); exported as a building is.
     # "tree": as a still, sized by its "height", its one collider round the trunk (export.py)
-    ("inspect", "inspect.py", ("creature", "building", "still", "tree"), lambda spec: []),
+    # "rock": as a still, a shape alone (no colour: Forge's one rock material draws every rock), closed and unwrapped
+    ("inspect", "inspect.py", ("creature", "building", "still", "tree", "rock"), lambda spec: []),
     # model.json "bake_size" (optional; absent: reduce.py's 4096): a smaller normal bake when memory is short
-    ("reduce", "reduce.py", ("creature", "building", "still", "tree"),
+    ("reduce", "reduce.py", ("creature", "building", "still", "tree", "rock"),
      lambda spec: [str(spec.get("triangles", 40000))] + ([str(spec["bake_size"])] if "bake_size" in spec else [])),
     ("rig", "rig.py", ("creature",), lambda spec: []),
-    ("export", "export.py", ("creature", "building", "still", "tree"), lambda spec: [str(spec.get("length", 12))]),
-    ("check_export", "check_export.py", ("creature", "building", "still", "tree"), lambda spec: []),
+    ("export", "export.py", ("creature", "building", "still", "tree", "rock"), lambda spec: [str(spec.get("length", 12))]),
+    ("check_export", "check_export.py", ("creature", "building", "still", "tree", "rock"), lambda spec: []),
     ("animate", "animate.py", ("creature",), lambda spec: []),
 ]
 # The lines each step prints that say how it went.
