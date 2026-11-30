@@ -7,5 +7,7 @@
  "bake_size": 2048,
  "roughness": 0.9,
  "lods": [0.6],
- "lods_about": "LOD1 at 60% alone: at 40% of 8,000 the fronds lost their teeth and at 12% they fell apart into scraps (checks of 2026-11-30)."
+ "lods_about": "LOD1 at 60% alone: at 40% of 8,000 the fronds lost their teeth and at 12% they fell apart into scraps (checks of 2026-11-30).",
+ "wind": {"bend": 0.03, "flutter": 0.06},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
 }

@@ -8,9 +8,29 @@
  ],
  "triangles": {
   "Spruce2_LOD0": 11998,
-  "Spruce2_LOD1": 4798
+  "Spruce2_Cards_LOD1": 12
  },
  "colliders": {
   "Spruce2_Trunk_COL": 44
+ },
+ "wind": {
+  "Spruce2_LOD0": {
+   "bend_m": 0.8,
+   "flutter_m": 0.283
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   4.43,
+   26.0
+  ],
+  "covered": 0.103,
+  "normal_x_left_right": [
+   -0.593,
+   0.572
+  ]
  }
 }

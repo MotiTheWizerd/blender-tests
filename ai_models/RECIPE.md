@@ -24,7 +24,7 @@ its one collider is a column round its trunk (as thick as the trunk 2-6% up, `"t
 `"trunk"` of the height, default 0.6, tapering to half), so what walks into it stops at the trunk and passes under
 the branches. Any model may say `"roughness"` (and `"metallic"`) to set its surface over the AI's map (a tree's
 needles matte: 0.92), and `"lods"`, the shares of its coarser levels (default `[0.4, 0.12]`; Tripo's branch slabs
-break apart below about a third, so the spruce keeps `[0.4]` until the far level comes as cards).
+break apart below about a third, so the spruces keep none, `[]`, and go straight to their far cards, below).
 
 A **plant or a piece of deadwood** (`blueberry_bush`, `autumn_fern`, `heather`, `rotten_stump`, `fallen_log`,
 2026-11-30) is a `"still"`: one hull round the whole of it. Any still or building may be sized by its `"height"`
@@ -36,6 +36,27 @@ is part of its skin and stays. Its own
 measures in place of `true`: `{"wide": 0, "low": 0.07}` drops every shell ending in the lowest 7% (`spruce_4`: the patch
 and the tufts of grass at a tree's foot). Thin leaves break up early when reduced: look at `export_lods.jpg` and set
 `"lods"` (the bush `[0.4]`, the fern `[0.6]`). A log that came lying askew is turned along Y by `"turn"` (its long axis by PCA).
+
+**Wind** (`"wind": {"bend": metres, "flutter": metres}`; `wind.py`, 2026-12-01): how far a plant's top leans and its
+tips bob in a fresh breeze (6 m/s, Forge's reference wind), painted into every level's vertices as a colour (the
+attribute "Wind", linear, exported as it is: R the lean, by the square of the height, 1 = 1 m; G the bob, by how far
+out from the trunk's axis, none at the foot, 1 = 0.5 m). Forge's `Forge/Foliage` shader moves it by them
+(`Shaders/ForgeWind.hlsl` reads the same two units: change them in both), and the model's `<Name>.json` says
+`"foliage": true`, which also draws both faces of it (Tripo's needles and leaves are sheets: drawn from one side a
+spruce lost half its branches). The spruces 0.2 to 0.8 m of lean and 0.1 to 0.3 of bob, the bush, fern and heather
+a few centimetres. `check_export.py` reads the colours back out of the FBX (`EXPORT wind in the FBX`): they must
+match model.json.
+
+**Far cards** (`"cards": true`, a tree; `far_cards.py`): the tree's last level, six flat pictures of it taken every
+60 degrees (Cycles, no light: its colour in its own shade, alpha where it isn't, and normals mostly of its shape as
+a whole, so a far tree is lit as one soft body), each on a card through its axis facing where it was taken from, two
+back to back on each of three planes: 12 triangles, drawn from the front alone. Their maps are a part's,
+`<Name>_Cards_BaseColor.png` (1024, 3 x 2, the colour bled past the tree's edge), `_Normal.png`,
+`_MetallicSmoothness.png`; the mesh is `<Name>_Cards_LOD<n>`; `<Name>.json` says `"cardParts": ["Cards"]` and
+`"lodHeights"` (model.json `"lod_heights"`; by default the cards take over under half the screen's height). **LOOK**
+at `checks/export_cards.png` (the six pictures over grey) and, in Forge, at the tree beside its cards
+(`LODGroup.ForceLOD`). The spruces keep no coarser mesh (`"lods": []`): beside the cards, 40% of the slabs was
+ragged scraps.
 
 Each model's folder holds three things (`place.py` says where, for every script):
 

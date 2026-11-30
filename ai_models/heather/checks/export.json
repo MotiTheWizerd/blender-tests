@@ -13,5 +13,19 @@
  },
  "colliders": {
   "Heather_Body_COL": 184
+ },
+ "wind": {
+  "Heather_LOD0": {
+   "bend_m": 0.03,
+   "flutter_m": 0.025
+  },
+  "Heather_LOD1": {
+   "bend_m": 0.03,
+   "flutter_m": 0.025
+  },
+  "Heather_LOD2": {
+   "bend_m": 0.03,
+   "flutter_m": 0.025
+  }
  }
 }

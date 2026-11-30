@@ -5,5 +5,7 @@
  "drop_ground": true,
  "triangles": 6000,
  "bake_size": 2048,
- "roughness": 0.9
+ "roughness": 0.9,
+ "wind": {"bend": 0.03, "flutter": 0.025},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
 }

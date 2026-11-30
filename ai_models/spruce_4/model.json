@@ -7,6 +7,9 @@
  "triangles": 5783,
  "bake_size": 2048,
  "roughness": 0.92,
- "lods": [0.4],
- "lods_about": "LOD1 alone, as the other spruces: the far level comes with far cards."
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between: at 40% the branch slabs were ragged scraps beside the cards (seen side by side in Forge, 2026-12-01), and at 12% they fell apart.",
+ "wind": {"bend": 0.35, "flutter": 0.18},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
 }

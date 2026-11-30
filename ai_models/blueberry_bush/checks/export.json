@@ -12,5 +12,15 @@
  },
  "colliders": {
   "BlueberryBush_Body_COL": 210
+ },
+ "wind": {
+  "BlueberryBush_LOD0": {
+   "bend_m": 0.06,
+   "flutter_m": 0.04
+  },
+  "BlueberryBush_LOD1": {
+   "bend_m": 0.06,
+   "flutter_m": 0.04
+  }
  }
 }

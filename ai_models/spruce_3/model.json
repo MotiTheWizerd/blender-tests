@@ -7,6 +7,9 @@
  "roughness": 0.92,
  "trunk_radius": 0.08,
  "trunk_about": "Its roots spread over the ground where the trunk is measured (2-6% up is 8-24 cm on a 4 m tree), which made a 0.73 m column; the stem is about 8 cm, seen in the renders.",
- "lods": [0.4],
- "lods_about": "LOD1 alone: at 12% the branch slabs fall apart into scraps (checks of 2026-11-29); the far level comes with far cards."
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between: at 40% the branch slabs were ragged scraps beside the cards (seen side by side in Forge, 2026-12-01), and at 12% they fell apart.",
+ "wind": {"bend": 0.2, "flutter": 0.1},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
 }
