@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.003,
+ "size_m": [
+  2.0,
+  2.0,
+  1.3
+ ],
+ "triangles": {
+  "RottenStump_LOD0": 8000,
+  "RottenStump_LOD1": 3200,
+  "RottenStump_LOD2": 959
+ },
+ "colliders": {
+  "RottenStump_Body_COL": 132
+ }
+}

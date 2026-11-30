@@ -1,0 +1,17 @@
+{
+ "length": 6.0,
+ "scale": 4.949,
+ "size_m": [
+  2.69,
+  6.0,
+  1.67
+ ],
+ "triangles": {
+  "FallenLog_LOD0": 7999,
+  "FallenLog_LOD1": 3198,
+  "FallenLog_LOD2": 958
+ },
+ "colliders": {
+  "FallenLog_Body_COL": 168
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "objects": [
+  {
+   "name": "b91bab80_1fb9_4b3f_b279_f63b77d4274b",
+   "vertices": 53933,
+   "welded_vertices": 25702,
+   "faces": 46202,
+   "triangles": 46202,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "b91bab80_1fb9_4b3f_b279_f63b77d4274b"
+   ],
+   "shells": 46,
+   "biggest_shells": [
+    1187,
+    1091,
+    655,
+    639,
+    638,
+    632,
+    624,
+    614
+   ],
+   "open_edges": 5702,
+   "non_manifold_edges": 426
+  }
+ ],
+ "materials": [
+  {
+   "name": "b91bab80_1fb9_4b3f_b279_f63b77d4274b",
+   "maps": {
+    "Base Color": "fern_plant_3d_model_basecolor"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "fern_plant_3d_model_basecolor",
+   "size": [
+    8192,
+    8192
+   ],
+   "colorspace": "sRGB"
+  }
+ ],
+ "size_m": [
+  1.0,
+  0.989,
+  0.619
+ ],
+ "min": [
+  -0.5,
+  -0.495,
+  -0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

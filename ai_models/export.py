@@ -51,10 +51,10 @@ body = next(o for o in scene.objects if o.type == "MESH")
 mesh = body.data.copy()
 mesh.transform(body.matrix_world)          # (model.json "turn" was applied by reduce.py)
 
-# Size and pivot: `length` along Y (front to back), a tree's "height" along Z, the lowest point on the pivot, the
-# footprint centred on it.
+# Size and pivot: `length` along Y (front to back), or model.json "height" along Z where it says one (a tree, a
+# plant), the lowest point on the pivot, the footprint centred on it.
 co = np.empty(len(mesh.vertices) * 3); mesh.vertices.foreach_get("co", co); co = co.reshape(-1, 3)
-k = C.spec["height"] / (co[:, 2].max() - co[:, 2].min()) if TREE else LENGTH / (co[:, 1].max() - co[:, 1].min())
+k = C.spec["height"] / (co[:, 2].max() - co[:, 2].min()) if "height" in C.spec else LENGTH / (co[:, 1].max() - co[:, 1].min())
 centre = (co.min(0) + co.max(0)) / 2
 mesh.transform(Matrix.Scale(k, 4) @ Matrix.Translation((-centre[0], -centre[1], -co[:, 2].min())))
 mesh.update()
@@ -79,6 +79,15 @@ elif BUILDING:
     bounds = [-1e9] + cuts + [1e9]
     points = {("Body" if not cuts else f"Part{i}"): [v.co.copy() for v in mesh.vertices if bounds[i] <= v.co.z <= bounds[i + 1]]
               for i in range(len(bounds) - 1)}
+    # model.json "hull_trim" (optional, a share of the vertices): the thin things that stand off a body (a fallen
+    # log's dead twigs) would swell its hull into the air round it, so the vertices past that share at each end of
+    # each axis are left out of it: the hull wraps the body, and the twigs are walked through.
+    trim = C.spec.get("hull_trim")
+    if trim:
+        for region, pts in points.items():
+            p = np.array(pts)
+            lo, hi = np.quantile(p, trim, axis=0), np.quantile(p, 1 - trim, axis=0)
+            points[region] = [Vector(c) for c in p[((p >= lo) & (p <= hi)).all(axis=1)]]
 else:
     # The regions, from the weights (on the same vertices: the copy keeps their order).
     names = {g.index: g.name for g in body.vertex_groups}

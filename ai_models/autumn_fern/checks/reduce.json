@@ -1,0 +1,13 @@
+{
+ "triangles_target": 10000,
+ "bake_size": 2048,
+ "ground_dropped": {
+  "shells": 1,
+  "faces": 1797
+ },
+ "triangles_source": 44397,
+ "decimate_s": 0.4,
+ "triangles": 9999,
+ "bake_s": 1.9,
+ "total_s": 7.3
+}

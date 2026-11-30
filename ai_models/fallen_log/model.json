@@ -1,0 +1,11 @@
+{
+ "kind": "still",
+ "about": "A fallen spruce log from Tripo (Moti, 2026-11-30, \"fallen tree log 3d model\"; he sent it twice, the same model): a trunk broken off at one end into splinters, rough bark with moss along its top, dead branch stubs and thin twigs standing off it, a strip of forest litter under it, part of its skin. One mesh of 10,971 triangles, colour 8192 only. It came lying 42 degrees off the X axis, so it is turned 48 to lie along Y. 6 m long, chosen (a windfall to step over or walk round; 1.7 m to the tips of its branches).",
+ "turn": 48,
+ "length": 6,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "hull_trim": 0.04,
+ "hull_about": "Whole, its hull was 2.7 m wide and 1.7 m tall, the air between its twigs with it; without the outermost 4% of its vertices each way it wraps the trunk.",
+ "roughness": 0.9
+}

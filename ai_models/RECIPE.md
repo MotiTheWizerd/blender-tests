@@ -26,6 +26,17 @@ the branches. Any model may say `"roughness"` (and `"metallic"`) to set its surf
 needles matte: 0.92), and `"lods"`, the shares of its coarser levels (default `[0.4, 0.12]`; Tripo's branch slabs
 break apart below about a third, so the spruce keeps `[0.4]` until the far level comes as cards).
 
+A **plant or a piece of deadwood** (`blueberry_bush`, `autumn_fern`, `heather`, `rotten_stump`, `fallen_log`,
+2026-11-30) is a `"still"`: one hull round the whole of it. Any still or building may be sized by its `"height"`
+(m) in place of its length, as a tree is. `"drop_ground": true` (reduce.py) takes away the disc of soil the AI
+stands a plant on, which would lie on Forge's ground as a patch of another colour: the shell that spans most of the
+footprint both ways (0.6 of it) and ends low (under a quarter of the height); the plant then stands on what is
+left. It works where the disc is a shell of its own (the bush, the fern, the heather); a stump's or a log's litter
+is part of its skin and stays. Its own
+measures in place of `true`: `{"wide": 0, "low": 0.07}` drops every shell ending in the lowest 7% (`spruce_4`: the patch
+and the tufts of grass at a tree's foot). Thin leaves break up early when reduced: look at `export_lods.jpg` and set
+`"lods"` (the bush `[0.4]`, the fern `[0.6]`). A log that came lying askew is turned along Y by `"turn"` (its long axis by PCA).
+
 Each model's folder holds three things (`place.py` says where, for every script):
 
 | Where | What | In git |

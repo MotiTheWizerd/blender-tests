@@ -1,0 +1,16 @@
+{
+ "length": 12.0,
+ "scale": 10.25,
+ "size_m": [
+  4.79,
+  5.04,
+  10.0
+ ],
+ "triangles": {
+  "Spruce4_LOD0": 5498,
+  "Spruce4_LOD1": 2199
+ },
+ "colliders": {
+  "Spruce4_Trunk_COL": 44
+ }
+}

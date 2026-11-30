@@ -50,6 +50,37 @@ high.name = high.data.name = Title + "_High"
 
 bm = bmesh.new(); bm.from_mesh(high.data)
 bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
+# model.json "drop_ground" (optional, true): the AI stands a plant on a disc of soil of its own, which would lie on
+# Forge's ground as a patch of another colour. The disc is a shell apart from the plant's: one as wide as most of the
+# footprint (GROUND's "wide" share of it, both ways) that ends low (under its "low" share of the height). It goes, and the plant
+# stands on what is left (the export puts the lowest point on the pivot). A model without such a shell is refused.
+# Its own measures in place of true ({"wide": 0, "low": 0.07}: every shell that ends in the lowest 7%, the patch and
+# the tufts of grass round a tree's foot, spruce_4).
+GROUND = {"wide": 0.6, "low": 0.25}
+if C.spec.get("drop_ground"):
+    if isinstance(C.spec["drop_ground"], dict):
+        GROUND.update(C.spec["drop_ground"])
+    lo = Vector([min(v.co[i] for v in bm.verts) for i in range(3)])
+    size = Vector([max(v.co[i] for v in bm.verts) for i in range(3)]) - lo
+    seen, dropped = set(), []
+    for start in bm.verts:
+        if start in seen:
+            continue
+        shell, stack = [], [start]
+        seen.add(start)
+        while stack:
+            a = stack.pop(); shell.append(a)
+            for e in a.link_edges:
+                b = e.other_vert(a)
+                if b not in seen:
+                    seen.add(b); stack.append(b)
+        spans = [max(v.co[i] for v in shell) - min(v.co[i] for v in shell) for i in range(2)]
+        if all(spans[i] >= GROUND["wide"] * size[i] for i in range(2)) and max(v.co.z for v in shell) - lo.z < GROUND["low"] * size.z:
+            dropped.append(shell)
+    if not dropped:
+        raise RuntimeError(f'{NAME}: "drop_ground" found no wide, low shell to drop')
+    report["ground_dropped"] = {"shells": len(dropped), "faces": len({f for shell in dropped for v in shell for f in v.link_faces})}
+    bmesh.ops.delete(bm, geom=[v for shell in dropped for v in shell], context="VERTS")
 # model.json "uv_seams" (a cost factor; absent: 0, the old collapse): the vertices on a UV seam are made dear to
 # collapse, so the reduced faces don't span two of the AI's texture islands and stretch the colour across them (the
 # viking_longhouse's shingle roof, cut into many small islands, smeared without it). The seams get half weight:

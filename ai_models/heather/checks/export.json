@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 0.724,
+ "size_m": [
+  0.72,
+  0.67,
+  0.45
+ ],
+ "triangles": {
+  "Heather_LOD0": 6000,
+  "Heather_LOD1": 2400,
+  "Heather_LOD2": 720
+ },
+ "colliders": {
+  "Heather_Body_COL": 184
+ }
+}

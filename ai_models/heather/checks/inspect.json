@@ -1,0 +1,60 @@
+{
+ "objects": [
+  {
+   "name": "a6fcf97a_d741_4d58_8bbb_121fbbdae9a5",
+   "vertices": 7373,
+   "welded_vertices": 5085,
+   "faces": 6400,
+   "triangles": 6400,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "a6fcf97a_d741_4d58_8bbb_121fbbdae9a5"
+   ],
+   "shells": 50,
+   "biggest_shells": [
+    467,
+    420,
+    243,
+    195,
+    192,
+    179,
+    171,
+    165
+   ],
+   "open_edges": 3754,
+   "non_manifold_edges": 59
+  }
+ ],
+ "materials": [
+  {
+   "name": "a6fcf97a_d741_4d58_8bbb_121fbbdae9a5",
+   "maps": {
+    "Base Color": "heather_plant_3d_model_basecolor"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "heather_plant_3d_model_basecolor",
+   "size": [
+    8192,
+    8192
+   ],
+   "colorspace": "sRGB"
+  }
+ ],
+ "size_m": [
+  1.0,
+  0.93,
+  0.653
+ ],
+ "min": [
+  -0.5,
+  -0.465,
+  -0.0
+ ],
+ "armatures": [],
+ "animations": []
+}
