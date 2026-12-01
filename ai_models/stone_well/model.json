@@ -1,0 +1,7 @@
+{
+ "kind": "building",
+ "about": "A stone well from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): a round wall of dressed stone banded in iron, a wooden post holding a steep shingle roof, a bucket on its rope (208 shells, 47,781 triangles), colour 8192 only. 2.8 m to the roof's ridge, chosen.",
+ "height": 2.8,
+ "triangles": 12000,
+ "bake_size": 2048
+}

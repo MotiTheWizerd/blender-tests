@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 5.38,
+ "size_m": [
+  5.38,
+  5.35,
+  4.5
+ ],
+ "triangles": {
+  "RockSpires_LOD0": 5999,
+  "RockSpires_LOD1": 2399,
+  "RockSpires_LOD2": 719
+ },
+ "colliders": {
+  "RockSpires_Body_COL": 240
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "kind": "still",
+ "about": "A heap of dry brown leaves and bracken from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): many loose curled leaves (166 shells, 40,676 triangles), colour 8192 only. 0.45 m high and about 1.4 m across, chosen.",
+ "height": 0.45,
+ "triangles": 6000,
+ "bake_size": 2048,
+ "lods": [],
+ "roughness": 0.9,
+ "lods_about": "No coarser level: its loose leaves don't collapse (at 50% it kept 5,491 of 5,999 triangles)."
+}

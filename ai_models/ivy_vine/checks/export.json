@@ -1,0 +1,26 @@
+{
+ "length": 1.6,
+ "scale": 1.598,
+ "size_m": [
+  0.41,
+  1.6,
+  1.04
+ ],
+ "triangles": {
+  "IvyVine_LOD0": 6000,
+  "IvyVine_LOD1": 3197
+ },
+ "colliders": {
+  "IvyVine_Body_COL": 142
+ },
+ "wind": {
+  "IvyVine_LOD0": {
+   "bend_m": 0.02,
+   "flutter_m": 0.05
+  },
+  "IvyVine_LOD1": {
+   "bend_m": 0.018,
+   "flutter_m": 0.047
+  }
+ }
+}

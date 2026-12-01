@@ -1,0 +1,26 @@
+{
+ "length": 12.0,
+ "scale": 0.915,
+ "size_m": [
+  0.68,
+  0.91,
+  0.9
+ ],
+ "triangles": {
+  "DryGrassTuft_LOD0": 5999,
+  "DryGrassTuft_LOD1": 2999
+ },
+ "colliders": {
+  "DryGrassTuft_Body_COL": 148
+ },
+ "wind": {
+  "DryGrassTuft_LOD0": {
+   "bend_m": 0.1,
+   "flutter_m": 0.045
+  },
+  "DryGrassTuft_LOD1": {
+   "bend_m": 0.099,
+   "flutter_m": 0.045
+  }
+ }
+}

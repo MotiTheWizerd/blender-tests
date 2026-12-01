@@ -1,0 +1,21 @@
+{
+ "kind": "tree",
+ "about": "A gnarled shrub from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): a short twisted trunk on spreading roots under a dense crown of leaf clumps (706 shells, 44,952 triangles), colour 8192 only. It came on a mound of moss, one skin with its roots: cut away. 3 m tall, chosen.",
+ "height": 3,
+ "triangles": 10000,
+ "bake_size": 2048,
+ "lods": [],
+ "wind": {
+  "bend": 0.12,
+  "flutter": 0.1
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "drop_ground": {
+  "cut": 0.15,
+  "wide": 0,
+  "low": 0.25
+ },
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces."
+}

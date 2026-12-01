@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.806,
+ "size_m": [
+  2.15,
+  2.48,
+  2.8
+ ],
+ "triangles": {
+  "StoneWell_LOD0": 12000,
+  "StoneWell_LOD1": 4799,
+  "StoneWell_LOD2": 1439
+ },
+ "colliders": {
+  "StoneWell_Body_COL": 240
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "length": 12.0,
+ "scale": 1.432,
+ "size_m": [
+  1.37,
+  1.42,
+  0.45
+ ],
+ "triangles": {
+  "LeafLitter_LOD0": 5999
+ },
+ "colliders": {
+  "LeafLitter_Body_COL": 190
+ }
+}

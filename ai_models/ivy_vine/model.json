@@ -1,0 +1,16 @@
+{
+ "kind": "still",
+ "about": "A creeping ivy vine from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): a twisting woody stem with ivy leaves and a few trailing sprigs, to lie along a wall's top or a fallen log (89 shells, 50,055 triangles), colour 8192 only. 1.6 m long, chosen.",
+ "triangles": 6000,
+ "bake_size": 2048,
+ "lods": [
+  0.5
+ ],
+ "wind": {
+  "bend": 0.02,
+  "flutter": 0.05
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.85,
+ "length": 1.6
+}

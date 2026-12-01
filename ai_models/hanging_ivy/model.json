@@ -1,0 +1,16 @@
+{
+ "kind": "still",
+ "about": "A curtain of ivy from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): a cushion of leaves with long trailing strands hanging under it, to drape over a wall's top (410 shells, 43,505 triangles), colour 8192 only. 1.6 m from its top to the tips of its strands, chosen.",
+ "height": 1.6,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "lods": [
+  0.5
+ ],
+ "wind": {
+  "bend": 0.02,
+  "flutter": 0.08
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.85
+}
