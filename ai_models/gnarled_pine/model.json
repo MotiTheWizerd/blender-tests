@@ -1,0 +1,28 @@
+{
+ "kind": "tree",
+ "about": "A gnarled pine from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a thick twisted trunk leaning over, its needles in flat layered pads, an old tree of a cliff or a shrine (50 shells, 53,053 triangles), colour 8192 only. It came on a rocky disc of soil with stones and a broken stump, one skin with its roots: cut away. 8 m tall, chosen.",
+ "height": 8,
+ "drop_ground": {
+  "cut": 0.1,
+  "wide": 0,
+  "low": 0.2
+ },
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.15,
+  "flutter": 0.12
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "trunk_radius": 0.7,
+ "trunk": 0.3,
+ "trunk_about": "Measured 2-6% up the trunk takes in its roots; the trunk leans, so the column stops at 0.3 of the height; 0.7 m is its trunk's own half-width 10-25% up (the median reach from its axis, measured in Forge on 2026-12-01). Its axis is taken 10-16% up (\"trunk_band\"): at 2-6% its roots, spread to one side, pulled it 1 to 1.5 m off the trunk.",
+ "trunk_band": [
+  0.1,
+  0.16
+ ]
+}

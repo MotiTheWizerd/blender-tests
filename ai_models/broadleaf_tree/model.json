@@ -1,0 +1,16 @@
+{
+ "kind": "tree",
+ "about": "A broadleaf tree from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a straight trunk under a round crown of leaf clumps, an oak or a linden. One skin with its leaf clumps (50 shells, 51,066 triangles), colour 8192 only, no soil under it. 14 m tall, chosen.",
+ "height": 14,
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.4,
+  "flutter": 0.2
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
+}

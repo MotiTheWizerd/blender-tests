@@ -67,7 +67,10 @@ bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5)
 # to it, wound against the face the edge has, so the fill faces out as its neighbours do. (Blender's own hole filler
 # gave up on a rim that touches itself: it left half of rock_crag's open.)
 ROCK = C.spec.get("kind") == "rock"
-if C.spec.get("close", ROCK):
+
+
+def close_rims(bm, which=lambda rim: True):
+    """Fills each open rim `which` takes (all of them by default); returns (open edges, rims, rims filled)."""
     open_edges = [e for e in bm.edges if e.is_boundary]
     rims, seen = [], set()
     for start in open_edges:
@@ -82,23 +85,44 @@ if C.spec.get("close", ROCK):
                     if other.is_boundary and other not in seen:
                         seen.add(other); stack.append(other)
         rims.append(rim)
-    for rim in rims:
+    filled = [rim for rim in rims if which(rim)]
+    for rim in filled:
         corners = {v for e in rim for v in e.verts}
         middle = bm.verts.new(sum((v.co for v in corners), Vector()) / len(corners))
         for edge in rim:
             loop = edge.link_loops[0]                      # its one face runs loop.vert -> loop.link_loop_next.vert
             bm.faces.new((loop.link_loop_next.vert, loop.vert, middle))
-    report["closed"] = {"open_edges": len(open_edges), "rims": len(rims), "still_open": sum(1 for e in bm.edges if e.is_boundary)}
+    return len(open_edges), len(rims), len(filled)
+
+
+if C.spec.get("close", ROCK):
+    open_edges, rims, _ = close_rims(bm)
+    report["closed"] = {"open_edges": open_edges, "rims": rims, "still_open": sum(1 for e in bm.edges if e.is_boundary)}
 # model.json "drop_ground" (optional, true): the AI stands a plant on a disc of soil of its own, which would lie on
 # Forge's ground as a patch of another colour. The disc is a shell apart from the plant's: one as wide as most of the
 # footprint (GROUND's "wide" share of it, both ways) that ends low (under its "low" share of the height). It goes, and the plant
 # stands on what is left (the export puts the lowest point on the pivot). A model without such a shell is refused.
 # Its own measures in place of true ({"wide": 0, "low": 0.07}: every shell that ends in the lowest 7%, the patch and
 # the tufts of grass round a tree's foot, spruce_4).
+# A disc that is one skin with the tree (its roots run into it: the broadleaf trees of 2026-12-01) is cut away by
+# "cut", a share of the height: everything under that level goes, the model sliced flat there, and each rim the slice
+# leaves (a trunk's, a root's) is closed, so a tree on a slope shows no hole on its downhill side. The shells are then
+# measured on what is left, and finding none to drop is no failure when the cut took the disc.
 GROUND = {"wide": 0.6, "low": 0.25}
 if C.spec.get("drop_ground"):
     if isinstance(C.spec["drop_ground"], dict):
         GROUND.update(C.spec["drop_ground"])
+    if GROUND.get("cut"):
+        bottom = min(v.co.z for v in bm.verts)
+        level = bottom + GROUND["cut"] * (max(v.co.z for v in bm.verts) - bottom)
+        faces_before = len(bm.faces)
+        bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], dist=1e-6,
+                               plane_co=(0, 0, level), plane_no=(0, 0, 1), clear_inner=True)
+        bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context="VERTS")
+        faces_cut = faces_before - len(bm.faces)
+        on_cut = lambda rim: all(abs(v.co.z - level) < 1e-5 for e in rim for v in e.verts)
+        _, _, capped = close_rims(bm, on_cut)
+        report["ground_cut"] = {"at": GROUND["cut"], "faces": faces_cut, "rims_capped": capped}
     lo = Vector([min(v.co[i] for v in bm.verts) for i in range(3)])
     size = Vector([max(v.co[i] for v in bm.verts) for i in range(3)]) - lo
     seen, dropped = set(), []
@@ -116,7 +140,7 @@ if C.spec.get("drop_ground"):
         spans = [max(v.co[i] for v in shell) - min(v.co[i] for v in shell) for i in range(2)]
         if all(spans[i] >= GROUND["wide"] * size[i] for i in range(2)) and max(v.co.z for v in shell) - lo.z < GROUND["low"] * size.z:
             dropped.append(shell)
-    if not dropped:
+    if not dropped and not GROUND.get("cut"):
         raise RuntimeError(f'{NAME}: "drop_ground" found no wide, low shell to drop')
     report["ground_dropped"] = {"shells": len(dropped), "faces": len({f for shell in dropped for v in shell for f in v.link_faces})}
     bmesh.ops.delete(bm, geom=[v for shell in dropped for v in shell], context="VERTS")

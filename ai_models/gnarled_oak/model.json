@@ -1,0 +1,22 @@
+{
+ "kind": "tree",
+ "about": "A gnarled oak from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a twisted trunk on a wide spread of bare roots, crooked branches, clumps of leaves (52 shells, 58,327 triangles), colour 8192 only, no soil under it. 12 m tall, chosen.",
+ "height": 12,
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.3,
+  "flutter": 0.2
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "trunk_radius": 1.2,
+ "trunk_about": "Measured 2-6% up the trunk takes in its roots spread wide over the ground; 1.2 m is its trunk's own half-width 10-25% up (the median reach from its axis, measured in Forge on 2026-12-01). Its axis is taken 10-16% up (\"trunk_band\"): at 2-6% its roots, spread to one side, pulled it 1 to 1.5 m off the trunk.",
+ "trunk_band": [
+  0.1,
+  0.16
+ ]
+}

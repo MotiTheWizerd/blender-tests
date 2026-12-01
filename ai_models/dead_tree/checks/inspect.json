@@ -1,0 +1,54 @@
+{
+ "objects": [
+  {
+   "name": "dbdd1445_8c2b_4ba5_9dbd_cf2b779955b1",
+   "vertices": 57873,
+   "welded_vertices": 27601,
+   "faces": 54539,
+   "triangles": 54539,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "dbdd1445_8c2b_4ba5_9dbd_cf2b779955b1"
+   ],
+   "shells": 2,
+   "biggest_shells": [
+    27524,
+    77
+   ],
+   "open_edges": 806,
+   "non_manifold_edges": 31
+  }
+ ],
+ "materials": [
+  {
+   "name": "dbdd1445_8c2b_4ba5_9dbd_cf2b779955b1",
+   "maps": {
+    "Base Color": "dead_tree_3d_model_basecolor"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "dead_tree_3d_model_basecolor",
+   "size": [
+    8192,
+    8192
+   ],
+   "colorspace": "sRGB"
+  }
+ ],
+ "size_m": [
+  0.843,
+  0.678,
+  1.0
+ ],
+ "min": [
+  -0.421,
+  -0.339,
+  -0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 10.052,
+ "size_m": [
+  7.62,
+  9.17,
+  8.0
+ ],
+ "triangles": {
+  "GnarledPine_LOD0": 11999,
+  "GnarledPine_Cards_LOD1": 12
+ },
+ "colliders": {
+  "GnarledPine_Trunk_COL": 44
+ },
+ "wind": {
+  "GnarledPine_LOD0": {
+   "bend_m": 0.15,
+   "flutter_m": 0.12
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   9.03,
+   8.0
+  ],
+  "covered": 0.263,
+  "normal_x_left_right": [
+   -0.581,
+   0.566
+  ]
+ }
+}

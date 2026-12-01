@@ -1,0 +1,23 @@
+{
+ "kind": "tree",
+ "about": "A banyan from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a massive trunk, a dome of round leaf clumps, aerial roots hanging to the ground (103 shells, 52,075 triangles), colour 8192 only. It came on a disc of soil with low plants, one skin with its roots: cut away. 14 m tall, chosen.",
+ "height": 14,
+ "drop_ground": {
+  "cut": 0.11,
+  "wide": 0,
+  "low": 0.2
+ },
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.25,
+  "flutter": 0.2
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "trunk_radius": 1.8,
+ "trunk_about": "Measured 2-6% up the trunk takes in its buttress roots and the aerial roots round it; 1.8 m is its trunk's own half-width 10-25% up (the median reach from its axis, measured in Forge on 2026-12-01)."
+}

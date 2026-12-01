@@ -65,10 +65,13 @@ mesh.update()
 if TREE:
     # One column round the trunk, as thick as the trunk is just above its root flare (the median reach of what stands
     # 2-6% up, so a low branch tip can't swell it; model.json "trunk_radius" in metres over it), up to "trunk" of the
-    # height (default 0.6: well into the crown, where nothing walks), tapering to half.
+    # height (default 0.6: well into the crown, where nothing walks), tapering to half. model.json "trunk_band" [from,
+    # to] (shares of the height) measures it higher, where roots spread to one side pull the axis off the trunk (the
+    # gnarled oak's and the leaning gnarled pine's).
     placed = np.empty(len(mesh.vertices) * 3); mesh.vertices.foreach_get("co", placed); placed = placed.reshape(-1, 3)
     height = placed[:, 2].max()
-    band = placed[(placed[:, 2] > 0.02 * height) & (placed[:, 2] < 0.06 * height)]
+    low, high = C.spec.get("trunk_band", (0.02, 0.06))
+    band = placed[(placed[:, 2] > low * height) & (placed[:, 2] < high * height)]
     axis = band[:, :2].mean(0) if len(band) else np.zeros(2)
     radius = C.spec.get("trunk_radius") or (float(np.median(np.linalg.norm(band[:, :2] - axis, axis=1))) if len(band) else 0.02 * height)
     top = C.spec.get("trunk", 0.6) * height

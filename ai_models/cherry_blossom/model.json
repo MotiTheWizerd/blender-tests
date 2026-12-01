@@ -1,0 +1,23 @@
+{
+ "kind": "tree",
+ "about": "A cherry tree in blossom from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a short trunk, spreading branches, pink flower clumps (221 shells, 46,998 triangles), colour 8192 only. It came on a flat disc of fallen petals, one skin with its roots: cut away. 7 m tall, chosen.",
+ "height": 7,
+ "drop_ground": {
+  "cut": 0.045,
+  "wide": 0,
+  "low": 0.06
+ },
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.25,
+  "flutter": 0.15
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "trunk_radius": 0.3,
+ "trunk_about": "Measured 2-6% up the trunk takes in its root flare; 0.3 m is its trunk's own half-width 10-25% up (the median reach from its axis, measured in Forge on 2026-12-01)."
+}

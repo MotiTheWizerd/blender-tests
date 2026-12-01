@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 8.945,
+ "size_m": [
+  8.81,
+  8.94,
+  7.0
+ ],
+ "triangles": {
+  "CherryBlossom_LOD0": 12000,
+  "CherryBlossom_Cards_LOD1": 12
+ },
+ "colliders": {
+  "CherryBlossom_Trunk_COL": 44
+ },
+ "wind": {
+  "CherryBlossom_LOD0": {
+   "bend_m": 0.25,
+   "flutter_m": 0.15
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   9.26,
+   7.0
+  ],
+  "covered": 0.22,
+  "normal_x_left_right": [
+   -0.599,
+   0.588
+  ]
+ }
+}

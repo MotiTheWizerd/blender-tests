@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 14.812,
+ "size_m": [
+  14.64,
+  14.76,
+  12.0
+ ],
+ "triangles": {
+  "GnarledOak_LOD0": 11999,
+  "GnarledOak_Cards_LOD1": 12
+ },
+ "colliders": {
+  "GnarledOak_Trunk_COL": 44
+ },
+ "wind": {
+  "GnarledOak_LOD0": {
+   "bend_m": 0.3,
+   "flutter_m": 0.2
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   16.12,
+   12.0
+  ],
+  "covered": 0.21,
+  "normal_x_left_right": [
+   -0.614,
+   0.587
+  ]
+ }
+}

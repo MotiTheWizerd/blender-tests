@@ -22,7 +22,9 @@ which. Models so far: `dragon` (creature, 12 m), `grass_house` (building, a Viki
 A **tree** (`"kind": "tree"`; `spruce_1`, 2026-11-29) runs a building's steps, but is sized by its `"height"` (m) and
 its one collider is a column round its trunk (as thick as the trunk 2-6% up, `"trunk_radius"` over it; up to
 `"trunk"` of the height, default 0.6, tapering to half), so what walks into it stops at the trunk and passes under
-the branches. Any model may say `"roughness"` (and `"metallic"`) to set its surface over the AI's map (a tree's
+the branches. Where roots spread at its foot, 2-6% up measures the roots: set `"trunk_radius"` from the trunk higher
+up, and `"trunk_band"` `[from, to]` where its axis is taken when the roots lie to one side (`gnarled_oak`,
+`gnarled_pine`: 10-16%). Any model may say `"roughness"` (and `"metallic"`) to set its surface over the AI's map (a tree's
 needles matte: 0.92), and `"lods"`, the shares of its coarser levels (default `[0.4, 0.12]`; Tripo's branch slabs
 break apart below about a third, so the spruces keep none, `[]`, and go straight to their far cards, below).
 
@@ -34,7 +36,13 @@ footprint both ways (0.6 of it) and ends low (under a quarter of the height); th
 left. It works where the disc is a shell of its own (the bush, the fern, the heather); a stump's or a log's litter
 is part of its skin and stays. Its own
 measures in place of `true`: `{"wide": 0, "low": 0.07}` drops every shell ending in the lowest 7% (`spruce_4`: the patch
-and the tufts of grass at a tree's foot). Thin leaves break up early when reduced: look at `export_lods.jpg` and set
+and the tufts of grass at a tree's foot). A disc that is **one skin with the tree** (its roots run into it: the
+broadleaf trees of 2026-12-01, `cherry_blossom`, `red_maple`, `weeping_willow`, `banyan`, `banyan_wide`,
+`gnarled_pine`) is cut away by `"cut"`, a share of the height: the model is sliced flat at that level, all under it
+goes, and each rim the slice leaves (a trunk's, a root's) is closed, so a tree on a slope shows no hole downhill; the
+shells are then measured on what is left (`{"cut": 0.03, "wide": 0, "low": 0.08}`: the leaves lying on the disc). Find
+the level from the disc's top (`reduce.json` "ground_cut", and **LOOK** at `reduce_compare.jpg`: no skirt of soil
+left round the foot). Thin leaves break up early when reduced: look at `export_lods.jpg` and set
 `"lods"` (the bush `[0.4]`, the fern `[0.6]`). A log that came lying askew is turned along Y by `"turn"` (its long axis by PCA).
 
 A **rock** (`"kind": "rock"`; `rock_crag`, `rock_mound`, 2026-12-01) is a still that is a shape alone: Moti's rule

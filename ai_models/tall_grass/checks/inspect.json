@@ -1,0 +1,60 @@
+{
+ "objects": [
+  {
+   "name": "tripo_node_7f3071c7-c007-42f1-b263-a5e671efc47e",
+   "vertices": 43757,
+   "welded_vertices": 24813,
+   "faces": 35552,
+   "triangles": 35552,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "tripo_mat_7f3071c7-c007-42f1-b263-a5e671efc47e"
+   ],
+   "shells": 216,
+   "biggest_shells": [
+    998,
+    643,
+    622,
+    618,
+    603,
+    596,
+    588,
+    587
+   ],
+   "open_edges": 13887,
+   "non_manifold_edges": 111
+  }
+ ],
+ "materials": [
+  {
+   "name": "tripo_mat_7f3071c7-c007-42f1-b263-a5e671efc47e",
+   "maps": {
+    "Base Color": "tripo_rgb_cd4b477e-fbcd-4b36-afda-c2ed8b4ed5fa"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "tripo_rgb_cd4b477e-fbcd-4b36-afda-c2ed8b4ed5fa",
+   "size": [
+    8192,
+    8192
+   ],
+   "colorspace": "sRGB"
+  }
+ ],
+ "size_m": [
+  0.871,
+  0.914,
+  1.0
+ ],
+ "min": [
+  -0.435,
+  -0.457,
+  0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

@@ -1,0 +1,23 @@
+{
+ "kind": "tree",
+ "about": "A maple in its autumn red from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): a straight trunk, a broad crown of red and orange leaves (788 shells, 42,649 triangles), colour 8192 only. It came on a disc of fallen leaves, one skin with its roots: cut away. 11 m tall, chosen.",
+ "height": 11,
+ "drop_ground": {
+  "cut": 0.05,
+  "wide": 0,
+  "low": 0.08
+ },
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "wind": {
+  "bend": 0.35,
+  "flutter": 0.2
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "trunk_radius": 0.5,
+ "trunk_about": "Measured 2-6% up the trunk takes in its root flare; 0.5 m is its trunk's own half-width 10-25% up (the median reach from its axis, measured in Forge on 2026-12-01)."
+}

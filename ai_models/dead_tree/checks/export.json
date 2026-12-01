@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 8.995,
+ "size_m": [
+  7.55,
+  6.11,
+  9.0
+ ],
+ "triangles": {
+  "DeadTree_LOD0": 11999,
+  "DeadTree_Cards_LOD1": 12
+ },
+ "colliders": {
+  "DeadTree_Trunk_COL": 44
+ },
+ "wind": {
+  "DeadTree_LOD0": {
+   "bend_m": 0.06,
+   "flutter_m": 0.08
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   7.55,
+   9.0
+  ],
+  "covered": 0.323,
+  "normal_x_left_right": [
+   -0.529,
+   0.528
+  ]
+ }
+}

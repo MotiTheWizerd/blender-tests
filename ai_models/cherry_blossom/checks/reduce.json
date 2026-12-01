@@ -1,0 +1,18 @@
+{
+ "triangles_target": 12000,
+ "bake_size": 2048,
+ "ground_cut": {
+  "at": 0.045,
+  "faces": 7885,
+  "rims_capped": 3
+ },
+ "ground_dropped": {
+  "shells": 47,
+  "faces": 1874
+ },
+ "triangles_source": 37757,
+ "decimate_s": 0.6,
+ "triangles": 12000,
+ "bake_s": 7.5,
+ "total_s": 15.0
+}

@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 13.991,
+ "size_m": [
+  12.27,
+  12.23,
+  14.0
+ ],
+ "triangles": {
+  "BroadleafTree_LOD0": 11999,
+  "BroadleafTree_Cards_LOD1": 12
+ },
+ "colliders": {
+  "BroadleafTree_Trunk_COL": 44
+ },
+ "wind": {
+  "BroadleafTree_LOD0": {
+   "bend_m": 0.4,
+   "flutter_m": 0.2
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   13.2,
+   14.0
+  ],
+  "covered": 0.328,
+  "normal_x_left_right": [
+   -0.537,
+   0.515
+  ]
+ }
+}
