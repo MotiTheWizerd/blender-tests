@@ -1,0 +1,15 @@
+{
+ "kind": "still",
+ "about": "A clump of white wildflowers from Tripo (Moti, 2026-12-01, the third batch for the golden-hour crossroads): grey-green stems and leaves under round white flower heads (78 shells, 50,476 triangles), colour 8192 only. 0.7 m tall, chosen.",
+ "height": 0.7,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "lods": [],
+ "wind": {
+  "bend": 0.06,
+  "flutter": 0.04
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "lods_about": "No coarser level: its thin petals and leaves don't collapse (at 50% it kept 8,424 of 8,580 triangles)."
+}

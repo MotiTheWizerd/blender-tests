@@ -1,0 +1,26 @@
+{
+ "length": 12.0,
+ "scale": 1.02,
+ "size_m": [
+  0.72,
+  1.02,
+  1.0
+ ],
+ "triangles": {
+  "DryGrassClump_LOD0": 6000,
+  "DryGrassClump_LOD1": 3000
+ },
+ "colliders": {
+  "DryGrassClump_Body_COL": 174
+ },
+ "wind": {
+  "DryGrassClump_LOD0": {
+   "bend_m": 0.1,
+   "flutter_m": 0.05
+  },
+  "DryGrassClump_LOD1": {
+   "bend_m": 0.1,
+   "flutter_m": 0.05
+  }
+ }
+}

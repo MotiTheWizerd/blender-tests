@@ -1,0 +1,16 @@
+{
+ "kind": "still",
+ "about": "A clump of dry golden grass with seed heads, from Tripo (Moti, 2026-12-01, the third batch for the golden-hour crossroads): a second look beside dry_grass_tuft, looser and taller (178 shells, 50,594 triangles), colour 8192 only. 1 m tall, chosen.",
+ "height": 1.0,
+ "triangles": 6000,
+ "bake_size": 2048,
+ "lods": [
+  0.5
+ ],
+ "wind": {
+  "bend": 0.1,
+  "flutter": 0.05
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9
+}

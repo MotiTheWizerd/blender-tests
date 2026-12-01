@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.71,
+ "size_m": [
+  2.68,
+  1.7,
+  1.8
+ ],
+ "triangles": {
+  "HayWagon_LOD0": 12000,
+  "HayWagon_LOD1": 4799,
+  "HayWagon_LOD2": 1439
+ },
+ "colliders": {
+  "HayWagon_Body_COL": 240
+ }
+}

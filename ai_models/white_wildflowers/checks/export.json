@@ -1,0 +1,21 @@
+{
+ "length": 12.0,
+ "scale": 0.674,
+ "size_m": [
+  0.61,
+  0.57,
+  0.7
+ ],
+ "triangles": {
+  "WhiteWildflowers_LOD0": 8580
+ },
+ "colliders": {
+  "WhiteWildflowers_Body_COL": 240
+ },
+ "wind": {
+  "WhiteWildflowers_LOD0": {
+   "bend_m": 0.06,
+   "flutter_m": 0.04
+  }
+ }
+}
