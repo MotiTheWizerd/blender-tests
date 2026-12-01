@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 1.272,
+ "size_m": [
+  1.27,
+  1.27,
+  0.9
+ ],
+ "triangles": {
+  "LogPile_LOD0": 7998,
+  "LogPile_LOD1": 3199,
+  "LogPile_LOD2": 959
+ },
+ "colliders": {
+  "LogPile_Body_COL": 240
+ }
+}

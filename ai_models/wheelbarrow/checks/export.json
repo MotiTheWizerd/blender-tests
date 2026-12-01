@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 1.575,
+ "size_m": [
+  0.97,
+  1.57,
+  0.7
+ ],
+ "triangles": {
+  "Wheelbarrow_LOD0": 5999,
+  "Wheelbarrow_LOD1": 2399,
+  "Wheelbarrow_LOD2": 1108
+ },
+ "colliders": {
+  "Wheelbarrow_Body_COL": 240
+ }
+}

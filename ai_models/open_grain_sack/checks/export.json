@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 0.723,
+ "size_m": [
+  0.59,
+  0.62,
+  0.7
+ ],
+ "triangles": {
+  "OpenGrainSack_LOD0": 4999,
+  "OpenGrainSack_LOD1": 1999,
+  "OpenGrainSack_LOD2": 598
+ },
+ "colliders": {
+  "OpenGrainSack_Body_COL": 240
+ }
+}

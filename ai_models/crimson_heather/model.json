@@ -1,0 +1,15 @@
+{
+ "kind": "still",
+ "about": "A cushion of crimson heather in flower from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): dense upright spikes (263 shells, 54,092 triangles), colour 8192 only. 0.6 m tall, chosen.",
+ "height": 0.6,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "lods": [],
+ "wind": {
+  "bend": 0.03,
+  "flutter": 0.03
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "lods_about": "No coarser level: its dense spikes don't collapse (at 50% it kept 7,617 of 8,000 triangles)."
+}

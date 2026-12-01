@@ -1,0 +1,26 @@
+{
+ "length": 12.0,
+ "scale": 1.398,
+ "size_m": [
+  1.3,
+  1.31,
+  1.4
+ ],
+ "triangles": {
+  "RedBerryBush_LOD0": 12000,
+  "RedBerryBush_LOD1": 4800
+ },
+ "colliders": {
+  "RedBerryBush_Body_COL": 124
+ },
+ "wind": {
+  "RedBerryBush_LOD0": {
+   "bend_m": 0.08,
+   "flutter_m": 0.05
+  },
+  "RedBerryBush_LOD1": {
+   "bend_m": 0.079,
+   "flutter_m": 0.05
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "length": 12.0,
+ "scale": 1.053,
+ "size_m": [
+  1.05,
+  1.06,
+  0.6
+ ],
+ "triangles": {
+  "WildBilberry_LOD0": 10000,
+  "WildBilberry_LOD1": 5000
+ },
+ "colliders": {
+  "WildBilberry_Body_COL": 212
+ },
+ "wind": {
+  "WildBilberry_LOD0": {
+   "bend_m": 0.04,
+   "flutter_m": 0.04
+  },
+  "WildBilberry_LOD1": {
+   "bend_m": 0.04,
+   "flutter_m": 0.04
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "kind": "building",
+ "about": "A slatted wooden shelter under a sloping roof, stacked full of split firewood, from Tripo ({WHEN}): 85 shells, 56,608 triangles, colour 8192 only. 1.9 m tall at its high side, chosen (about 2 m long).",
+ "height": 1.9,
+ "triangles": 14000,
+ "bake_size": 2048
+}

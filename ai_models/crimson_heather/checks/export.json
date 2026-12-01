@@ -1,0 +1,21 @@
+{
+ "length": 12.0,
+ "scale": 0.666,
+ "size_m": [
+  0.66,
+  0.67,
+  0.6
+ ],
+ "triangles": {
+  "CrimsonHeather_LOD0": 8000
+ },
+ "colliders": {
+  "CrimsonHeather_Body_COL": 232
+ },
+ "wind": {
+  "CrimsonHeather_LOD0": {
+   "bend_m": 0.03,
+   "flutter_m": 0.03
+  }
+ }
+}

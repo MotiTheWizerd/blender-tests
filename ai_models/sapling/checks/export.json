@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 2.501,
+ "size_m": [
+  1.71,
+  1.63,
+  2.5
+ ],
+ "triangles": {
+  "Sapling_LOD0": 7999,
+  "Sapling_Cards_LOD1": 12
+ },
+ "colliders": {
+  "Sapling_Trunk_COL": 44
+ },
+ "wind": {
+  "Sapling_LOD0": {
+   "bend_m": 0.15,
+   "flutter_m": 0.1
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 1024,
+  "triangles": 12,
+  "size_m": [
+   1.72,
+   2.5
+  ],
+  "covered": 0.222,
+  "normal_x_left_right": [
+   -0.586,
+   0.597
+  ]
+ }
+}

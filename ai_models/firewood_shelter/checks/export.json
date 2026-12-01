@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.04,
+ "size_m": [
+  1.09,
+  2.04,
+  1.9
+ ],
+ "triangles": {
+  "FirewoodShelter_LOD0": 13999,
+  "FirewoodShelter_LOD1": 5599,
+  "FirewoodShelter_LOD2": 1679
+ },
+ "colliders": {
+  "FirewoodShelter_Body_COL": 120
+ }
+}

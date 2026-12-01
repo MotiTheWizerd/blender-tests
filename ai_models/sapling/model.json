@@ -1,0 +1,21 @@
+{
+ "kind": "tree",
+ "about": "A young broadleaf sapling from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): a thin stem with a few branches of round leaves (392 shells, 38,872 triangles), colour 8192 only. It came on a mound of soil, dropped. 2.5 m tall, chosen.",
+ "height": 2.5,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "lods": [],
+ "wind": {
+  "bend": 0.15,
+  "flutter": 0.1
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces.",
+ "drop_ground": {
+  "wide": 0.3,
+  "low": 0.2
+ },
+ "ground_about": "The mound of soil and moss the AI stood it on: the shells over 0.3 of its footprint that end in its lowest fifth."
+}

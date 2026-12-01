@@ -1,0 +1,16 @@
+{
+ "kind": "tree",
+ "about": "A young birch from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): a slender white stem, thin branches and sparse small leaves (389 shells, 36,263 triangles), colour 8192 only. 5 m tall, chosen.",
+ "height": 5,
+ "triangles": 10000,
+ "bake_size": 2048,
+ "lods": [],
+ "wind": {
+  "bend": 0.25,
+  "flutter": 0.15
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height (a quarter, at Forge's bias). No coarser mesh between, as the spruces."
+}

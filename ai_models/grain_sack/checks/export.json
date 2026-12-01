@@ -1,0 +1,15 @@
+{
+ "length": 12.0,
+ "scale": 0.896,
+ "size_m": [
+  0.42,
+  0.64,
+  0.9
+ ],
+ "triangles": {
+  "GrainSack_LOD0": 4000
+ },
+ "colliders": {
+  "GrainSack_Body_COL": 214
+ }
+}

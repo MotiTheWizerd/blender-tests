@@ -1,0 +1,22 @@
+{
+ "kind": "still",
+ "about": "A low wild bilberry bush with dark blue berries from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): small leaves on wiry stems (641 shells, 40,077 triangles), colour 8192 only. It came on a disc of soil and stones, dropped. 0.6 m tall, chosen.",
+ "height": 0.6,
+ "triangles": 10000,
+ "bake_size": 2048,
+ "lods": [
+  0.5
+ ],
+ "wind": {
+  "bend": 0.04,
+  "flutter": 0.04
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "roughness": 0.9,
+ "drop_ground": {
+  "cut": 0.09,
+  "wide": 0,
+  "low": 0.18
+ },
+ "ground_about": "Its disc of soil and stones is one skin with its stems: cut away at 9% (at 4% the disc's mound and stones were left), and what is left ending under 18% dropped."
+}

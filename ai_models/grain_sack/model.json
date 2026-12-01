@@ -1,0 +1,9 @@
+{
+ "kind": "still",
+ "about": "A full sack of coarse cloth tied at its neck, from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): 8 shells, 55,132 triangles, colour 8192 only. 0.9 m tall, chosen.",
+ "height": 0.9,
+ "triangles": 4000,
+ "bake_size": 2048,
+ "lods": [],
+ "lods_about": "No coarser level: at 40% and 12% it kept 3,655 of 4,000 triangles."
+}
