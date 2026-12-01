@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 4.526,
+ "size_m": [
+  2.26,
+  1.81,
+  4.5
+ ],
+ "triangles": {
+  "RockStanding_LOD0": 4000,
+  "RockStanding_LOD1": 1600,
+  "RockStanding_LOD2": 480
+ },
+ "colliders": {
+  "RockStanding_Body_COL": 240
+ }
+}

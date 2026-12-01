@@ -1,0 +1,249 @@
+{
+ "objects": [
+  {
+   "name": "mesh_0",
+   "vertices": 36864,
+   "welded_vertices": 6146,
+   "faces": 12288,
+   "triangles": 12288,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_0"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    6146
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_1",
+   "vertices": 36864,
+   "welded_vertices": 6146,
+   "faces": 12288,
+   "triangles": 12288,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_1"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    6146
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_2",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_2"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_3",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_3"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_4",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_4"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_5",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_5"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_6",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_6"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_7",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_7"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_8",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_8"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  },
+  {
+   "name": "mesh_0_9",
+   "vertices": 9216,
+   "welded_vertices": 1538,
+   "faces": 3072,
+   "triangles": 3072,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_9"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    1538
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  }
+ ],
+ "materials": [
+  {
+   "name": "Material_0",
+   "maps": {}
+  },
+  {
+   "name": "Material_1",
+   "maps": {}
+  },
+  {
+   "name": "Material_2",
+   "maps": {}
+  },
+  {
+   "name": "Material_3",
+   "maps": {}
+  },
+  {
+   "name": "Material_4",
+   "maps": {}
+  },
+  {
+   "name": "Material_5",
+   "maps": {}
+  },
+  {
+   "name": "Material_6",
+   "maps": {}
+  },
+  {
+   "name": "Material_7",
+   "maps": {}
+  },
+  {
+   "name": "Material_8",
+   "maps": {}
+  },
+  {
+   "name": "Material_9",
+   "maps": {}
+  }
+ ],
+ "images": [],
+ "size_m": [
+  0.925,
+  0.706,
+  0.232
+ ],
+ "min": [
+  -0.463,
+  -0.353,
+  -0.116
+ ],
+ "armatures": [],
+ "animations": []
+}

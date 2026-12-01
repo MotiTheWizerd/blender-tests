@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.284,
+ "size_m": [
+  2.28,
+  1.83,
+  1.6
+ ],
+ "triangles": {
+  "RockBoulderRound_LOD0": 3998,
+  "RockBoulderRound_LOD1": 1598,
+  "RockBoulderRound_LOD2": 478
+ },
+ "colliders": {
+  "RockBoulderRound_Body_COL": 240
+ }
+}

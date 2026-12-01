@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.335,
+ "size_m": [
+  2.34,
+  1.63,
+  1.4
+ ],
+ "triangles": {
+  "RockBlockAngular_LOD0": 3998,
+  "RockBlockAngular_LOD1": 1598,
+  "RockBlockAngular_LOD2": 478
+ },
+ "colliders": {
+  "RockBlockAngular_Body_COL": 238
+ }
+}

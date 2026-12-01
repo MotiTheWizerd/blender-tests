@@ -1,0 +1,42 @@
+{
+ "objects": [
+  {
+   "name": "mesh_0",
+   "vertices": 29001,
+   "welded_vertices": 28216,
+   "faces": 56428,
+   "triangles": 56428,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "Material_0"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    28216
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  }
+ ],
+ "materials": [
+  {
+   "name": "Material_0",
+   "maps": {}
+  }
+ ],
+ "images": [],
+ "size_m": [
+  1.0,
+  0.7,
+  0.6
+ ],
+ "min": [
+  -0.5,
+  -0.35,
+  -0.3
+ ],
+ "armatures": [],
+ "animations": []
+}

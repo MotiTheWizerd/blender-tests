@@ -1,0 +1,15 @@
+{
+ "triangles_target": 4000,
+ "bake_size": 2048,
+ "meshes_joined": 10,
+ "closed": {
+  "open_edges": 0,
+  "rims": 0,
+  "still_open": 0
+ },
+ "triangles_source": 49152,
+ "decimate_s": 0.8,
+ "triangles": 4000,
+ "bake_s": 2.9,
+ "total_s": 11.3
+}

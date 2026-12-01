@@ -33,6 +33,15 @@ t0 = time.time()
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=C.whole)
 scene = bpy.context.scene
+# A model that came as several meshes (a scatter of loose stones, each its own) is made one, each where it stood.
+several = [o for o in scene.objects if o.type == "MESH"]
+if len(several) > 1:
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in several:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = several[0]
+    bpy.ops.object.join()
+    report["meshes_joined"] = len(several)
 high = next(o for o in scene.objects if o.type == "MESH")
 high.data.transform(high.matrix_world)       # the glTF's root baked in; the mesh stands on its own
 # model.json "turn" (optional, degrees about Z, counter-clockwise from above): a model the AI faced elsewhere than -Y

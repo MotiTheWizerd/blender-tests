@@ -1,0 +1,8 @@
+{
+ "kind": "rock",
+ "about": "A piece of cliff wall, for building rock faces: blocks and ledges on its front, a plain back. From the Semantix 3D editor's agent, its first work (2026-12-01), to the six-rock brief: a shape alone, closed all round with no flat base, so it is turned any way up. Its file is kept under the pipe's own name for a source, source_tripo.glb.",
+ "made_by": "Made in the Semantix 3D editor by its agent, to Brokkr's brief (Moti's own tool, 2026-12-01).",
+ "height": 10.0,
+ "triangles": 8000,
+ "bake_size": 2048
+}

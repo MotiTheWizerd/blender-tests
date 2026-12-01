@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 14.286,
+ "size_m": [
+  14.29,
+  5.0,
+  10.0
+ ],
+ "triangles": {
+  "RockCliff_LOD0": 8000,
+  "RockCliff_LOD1": 3200,
+  "RockCliff_LOD2": 960
+ },
+ "colliders": {
+  "RockCliff_Body_COL": 240
+ }
+}
