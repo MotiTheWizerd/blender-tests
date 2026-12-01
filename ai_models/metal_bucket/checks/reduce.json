@@ -1,0 +1,9 @@
+{
+ "triangles_target": 3000,
+ "bake_size": 2048,
+ "triangles_source": 46053,
+ "decimate_s": 0.9,
+ "triangles": 2999,
+ "bake_s": 4.1,
+ "total_s": 10.2
+}

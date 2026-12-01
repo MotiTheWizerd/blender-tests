@@ -1,0 +1,26 @@
+{
+ "length": 12.0,
+ "scale": 2.196,
+ "size_m": [
+  2.19,
+  2.19,
+  1.8
+ ],
+ "triangles": {
+  "PampasGrass_LOD0": 8000,
+  "PampasGrass_LOD1": 3999
+ },
+ "colliders": {
+  "PampasGrass_Body_COL": 146
+ },
+ "wind": {
+  "PampasGrass_LOD0": {
+   "bend_m": 0.15,
+   "flutter_m": 0.1
+  },
+  "PampasGrass_LOD1": {
+   "bend_m": 0.149,
+   "flutter_m": 0.099
+  }
+ }
+}

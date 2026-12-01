@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.031,
+ "size_m": [
+  2.02,
+  0.63,
+  1.2
+ ],
+ "triangles": {
+  "StickFence_LOD0": 4999,
+  "StickFence_LOD1": 1999,
+  "StickFence_LOD2": 1642
+ },
+ "colliders": {
+  "StickFence_Body_COL": 114
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.57,
+ "size_m": [
+  0.43,
+  1.18,
+  2.6
+ ],
+ "triangles": {
+  "CrossroadsSignpost_LOD0": 5259,
+  "CrossroadsSignpost_LOD1": 5228,
+  "CrossroadsSignpost_LOD2": 5228
+ },
+ "colliders": {
+  "CrossroadsSignpost_Body_COL": 144
+ }
+}

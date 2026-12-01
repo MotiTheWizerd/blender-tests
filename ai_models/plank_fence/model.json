@@ -1,0 +1,11 @@
+{
+ "kind": "still",
+ "about": "A panel of pointed planks on two rails from Tripo (Moti, 2026-12-01, the second batch for the golden-hour crossroads): 15 shells, 29,476 triangles, colour 8192 only. 1 m tall and about 2 m long, chosen.",
+ "height": 1.0,
+ "triangles": 12000,
+ "bake_size": 2048,
+ "turn": 90,
+ "turn_about": "It came running along Y; turned 90 degrees to run along X, across its front, as Forge's fences do, so a place_line run of them lies end to end.",
+ "lods": [],
+ "lods_about": "No coarser level: its flat planks don't collapse (at 40% and 12% it kept 3,096 of 3,168 triangles)."
+}

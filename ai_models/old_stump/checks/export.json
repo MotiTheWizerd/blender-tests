@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 1.408,
+ "size_m": [
+  1.41,
+  1.38,
+  0.9
+ ],
+ "triangles": {
+  "OldStump_LOD0": 7999,
+  "OldStump_LOD1": 3199,
+  "OldStump_LOD2": 959
+ },
+ "colliders": {
+  "OldStump_Body_COL": 240
+ }
+}

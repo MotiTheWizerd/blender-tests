@@ -1,0 +1,9 @@
+{
+ "kind": "still",
+ "about": "A rustic fence of rough stakes from Tripo (Moti, 2026-12-01, the second batch for the golden-hour crossroads): uneven poles lashed to two rails, tufts of grass at its foot (219 shells, 43,829 triangles), colour 8192 only. 1.2 m tall and about 2 m long, chosen.",
+ "height": 1.2,
+ "triangles": 5000,
+ "bake_size": 2048,
+ "turn": 90,
+ "turn_about": "It came running along Y; turned 90 degrees to run along X, across its front, as Forge's fences do, so a place_line run of them lies end to end."
+}

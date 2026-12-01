@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 3.341,
+ "size_m": [
+  3.34,
+  2.67,
+  2.0
+ ],
+ "triangles": {
+  "FarmWagon_LOD0": 12000,
+  "FarmWagon_LOD1": 4799,
+  "FarmWagon_LOD2": 2487
+ },
+ "colliders": {
+  "FarmWagon_Body_COL": 202
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "length": 12.0,
+ "scale": 1.967,
+ "size_m": [
+  1.97,
+  0.04,
+  1.0
+ ],
+ "triangles": {
+  "PlankFence_LOD0": 12000
+ },
+ "colliders": {
+  "PlankFence_Body_COL": 240
+ }
+}

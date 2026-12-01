@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 3.935,
+ "size_m": [
+  3.36,
+  3.93,
+  3.6
+ ],
+ "triangles": {
+  "ShingledShed_LOD0": 14000,
+  "ShingledShed_LOD1": 5599,
+  "ShingledShed_LOD2": 2370
+ },
+ "colliders": {
+  "ShingledShed_Body_COL": 240
+ }
+}
