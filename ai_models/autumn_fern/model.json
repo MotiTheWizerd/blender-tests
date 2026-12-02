@@ -1,5 +1,6 @@
 {
  "kind": "still",
+ "walk_through": true,
  "about": "A fern in its autumn colour from Tripo (Moti, 2026-11-30, \"fern plant 3d model\"): a rosette of arching rust-brown fronds, each frond a shell of its own (46 shells, 46,202 triangles), colour 8192 only. It came on a mound of dry litter, dropped. 0.6 m tall, chosen (about 1 m across).",
  "height": 0.6,
  "drop_ground": true,

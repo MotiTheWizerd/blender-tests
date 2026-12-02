@@ -1,5 +1,6 @@
 {
  "kind": "still",
+ "walk_through": true,
  "about": "A clump of white wildflowers from Tripo (Moti, 2026-12-01, the third batch for the golden-hour crossroads): grey-green stems and leaves under round white flower heads (78 shells, 50,476 triangles), colour 8192 only. 0.7 m tall, chosen.",
  "height": 0.7,
  "triangles": 8000,

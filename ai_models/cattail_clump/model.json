@@ -1,5 +1,6 @@
 {
  "kind": "still",
+ "walk_through": true,
  "about": "A clump of cattails (Forge has an older single Cattails; this is the Cattail Clump) from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): long blades and brown seed heads on stalks, each a sheet or a stalk of its own (539 shells, 31,852 triangles), colour 8192 only. 1.7 m tall, chosen (at the water's edge).",
  "height": 1.7,
  "triangles": 8000,

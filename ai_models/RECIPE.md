@@ -66,6 +66,12 @@ spruce lost half its branches). The spruces 0.2 to 0.8 m of lean and 0.1 to 0.3 
 a few centimetres. `check_export.py` reads the colours back out of the FBX (`EXPORT wind in the FBX`): they must
 match model.json.
 
+**Walked through** (`"walk_through": true`, a still; 2026-12-02, Moti: "walk through plants"): grass, bushes, ferns,
+heather, flowers, ivy and the heap of leaves stand in nobody's way. The model keeps its one hull, and its
+`<Name>.json` says `"walkThrough": true`: Forge's Build Models makes the hull a trigger, which the editor's picks
+still meet and whoever walks, looks, strikes or shoots passes through. Every new plant that is no tree says it; a
+tree (its trunk), a stump, a log and a rock don't.
+
 **Far cards** (`"cards": true`, a tree; `far_cards.py`): the tree's last level, six flat pictures of it taken every
 60 degrees (Cycles, no light: its colour in its own shade, alpha where it isn't, and normals mostly of its shape as
 a whole, so a far tree is lit as one soft body), each on a card through its axis facing where it was taken from, two

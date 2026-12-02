@@ -1,5 +1,6 @@
 {
  "kind": "still",
+ "walk_through": true,
  "about": "A clump of tall grass with foxtail seed heads from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): long arching blades and yellow-green spikes, each blade a sheet of its own (216 shells, 35,552 triangles), colour 8192 only. 1.2 m tall, chosen (to the hip, at the edge of a meadow or a bog).",
  "height": 1.2,
  "triangles": 8000,

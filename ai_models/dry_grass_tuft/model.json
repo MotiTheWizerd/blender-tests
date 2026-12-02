@@ -1,5 +1,6 @@
 {
  "kind": "still",
+ "walk_through": true,
  "about": "A tuft of dry golden grass with seed heads on tall stalks, from Tripo (Moti, 2026-12-01, the first batch for the golden-hour crossroads): long arching blades, each a sheet of its own (208 shells, 52,885 triangles), colour 8192 only. 0.9 m tall, chosen.",
  "height": 0.9,
  "triangles": 6000,

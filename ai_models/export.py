@@ -168,6 +168,14 @@ if WIND:
     extras["wind"] = {o.name: wind.paint(o.data, WIND, shape) for o in drawn}
     forge["foliage"] = True
 
+# model.json "walk_through": true: what stands in nobody's way (grass, a bush, flowers, ivy, a heap of leaves). Its
+# hull is exported as every model's is; Forge keeps it as a trigger, which its editor's picks meet and whoever walks,
+# looks, strikes or shoots passes through. A tree says nothing: its trunk stops what walks into it.
+if C.spec.get("walk_through"):
+    if TREE or ROCK:
+        raise RuntimeError(f'{NAME}: a {C.spec["kind"]} stands in the way: it is not "walk_through"')
+    forge["walkThrough"] = True
+
 # model.json "cards": true (far_cards.py): the tree's last level, six flat pictures of it, which only lean with the
 # wind. "lod_heights": the share of the screen's height under which each level gives way to the next (the last is
 # culled as every model is); a tree with cards steps down sooner than Forge's own spread, since a forest is thousands
