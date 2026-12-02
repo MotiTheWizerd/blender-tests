@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A clump of dry golden grass with seed heads, from Tripo (Moti, 2026-12-01, the third batch for the golden-hour crossroads): a second look beside dry_grass_tuft, looser and taller (178 shells, 50,594 triangles), colour 8192 only. 1 m tall, chosen.",
  "height": 1.0,
  "triangles": 6000,

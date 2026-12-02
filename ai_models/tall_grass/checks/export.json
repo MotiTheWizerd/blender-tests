@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "TallGrass_LOD0": 8000,
-  "TallGrass_LOD1": 4000
+  "TallGrass_LOD1": 4000,
+  "TallGrass_Cards_LOD2": 12
  },
  "colliders": {
   "TallGrass_Body_COL": 184
@@ -22,5 +23,19 @@
    "bend_m": 0.12,
    "flutter_m": 0.06
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   1.07,
+   1.2
+  ],
+  "covered": 0.304,
+  "normal_x_left_right": [
+   -0.616,
+   0.619
+  ]
  }
 }

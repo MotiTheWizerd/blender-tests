@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "CattailClump_LOD0": 8000,
-  "CattailClump_LOD1": 4000
+  "CattailClump_LOD1": 4000,
+  "CattailClump_Cards_LOD2": 12
  },
  "colliders": {
   "CattailClump_Body_COL": 194
@@ -22,5 +23,19 @@
    "bend_m": 0.15,
    "flutter_m": 0.05
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   2.51,
+   1.7
+  ],
+  "covered": 0.209,
+  "normal_x_left_right": [
+   -0.608,
+   0.621
+  ]
  }
 }

@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A clump of cattails (Forge has an older single Cattails; this is the Cattail Clump) from Tripo (Moti, 2026-12-01, one of eleven Tripo models for the open world): long blades and brown seed heads on stalks, each a sheet or a stalk of its own (539 shells, 31,852 triangles), colour 8192 only. 1.7 m tall, chosen (at the water's edge).",
  "height": 1.7,
  "triangles": 8000,

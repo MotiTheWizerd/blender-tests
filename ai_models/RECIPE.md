@@ -83,6 +83,18 @@ at `checks/export_cards.png` (the six pictures over grey) and, in Forge, at the 
 (`LODGroup.ForceLOD`). The spruces keep no coarser mesh (`"lods": []`): beside the cards, 40% of the slabs was
 ragged scraps.
 
+**A plant's far cards** (2026-12-02, Moti: "yes, do the cards"): Forge's ground cover grows plants by the hundred
+where a ground is painted, and Tripo's plants are 6,000 to 12,000 triangles, so each plant that is no tree has cards
+too: `"cards": true`, `"cards_atlas": 512` (a knee-high plant needs no 1024; the option is far_cards.py's `size`) and
+its own `"lod_heights"`, since the default ones are a forest's: `[0.15, 0.1]` with one coarser mesh, `[0.1]` with
+none. The cards take over under a tenth of the screen's height (a twentieth at Forge's LOD bias: past some 10 m for
+a knee-high plant placed by hand; ground cover, which keeps its levels half as far, sooner), so a hand-placed plant
+is the same plant up close. The twelve of 2026-12-02: `white_wildflowers`, `tall_grass`, `autumn_fern`,
+`wild_bilberry`, `heather` (its 12% mesh gave way to the cards: `"lods": [0.4]`), `dry_grass_tuft`,
+`dry_grass_clump`, `blueberry_bush`, `crimson_heather`, `red_berry_bush`, `pampas_grass`, `cattail_clump`. Only the
+export step ran again (`python run.py <name> --from export`, half a minute each); into Forge went the FBX, the
+`<Name>.json` and the three `_Cards_` maps, the plant's own maps being as they were. Every new plant says the same.
+
 Each model's folder holds three things (`place.py` says where, for every script):
 
 | Where | What | In git |

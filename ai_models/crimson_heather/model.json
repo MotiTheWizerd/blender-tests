@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A cushion of crimson heather in flower from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): dense upright spikes (263 shells, 54,092 triangles), colour 8192 only. 0.6 m tall, chosen.",
  "height": 0.6,
  "triangles": 8000,

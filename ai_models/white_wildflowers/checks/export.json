@@ -7,7 +7,8 @@
   0.7
  ],
  "triangles": {
-  "WhiteWildflowers_LOD0": 8580
+  "WhiteWildflowers_LOD0": 8580,
+  "WhiteWildflowers_Cards_LOD1": 12
  },
  "colliders": {
   "WhiteWildflowers_Body_COL": 240
@@ -17,5 +18,19 @@
    "bend_m": 0.06,
    "flutter_m": 0.04
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.61,
+   0.7
+  ],
+  "covered": 0.414,
+  "normal_x_left_right": [
+   -0.649,
+   0.623
+  ]
  }
 }

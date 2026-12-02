@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A blueberry bush from Tripo (Moti, 2026-11-30, \"blueberry bush 3d model\"): many thin upright stems, small oval leaves from green to yellow-green, dark blue berries, each leaf modelled (609 shells, 39,657 triangles), colour 8192 only. It came on a disc of mossy soil, dropped. 0.8 m tall, chosen (undergrowth to the knee and hip; placed at 0.7 to 1.3 of it).",
  "height": 0.8,
  "drop_ground": true,

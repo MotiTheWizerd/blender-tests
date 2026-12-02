@@ -1,6 +1,7 @@
 """A tree's far level: flat cards carrying pictures of it, for when it stands too far off for its branches to matter.
 
-model.json "cards": true (a tree). The tree is pictured from six sides (every 60 degrees round its axis), straight on,
+model.json "cards": true (a tree; since 2026-12-02 a plant too, which Forge's ground cover grows by the hundred:
+"cards_atlas": 512 for one knee-high). The tree is pictured from six sides (every 60 degrees round its axis), straight on,
 with no light of its own: its colour as painted, in its own shade where its branches close it in, cut out of nothing
 (alpha), and the normals each picture is lit by. Each picture goes on a card through the tree's axis, facing where it was taken from; the three planes each
 carry two cards, back to back, so a card is drawn from its front alone (Forge's "cardParts": cut out, one face) and
@@ -27,7 +28,7 @@ COLUMNS, ROWS = 3, 2
 ATLAS = 1024
 MARGIN = 0.03        # of the picture's height, left empty round the tree
 SAMPLES = 32
-BLEED = 24           # texels the colour is carried out from the tree's edge
+BLEED = 24           # texels the colour is carried out from the tree's edge (in an atlas of ATLAS; fewer in a smaller)
 ROUND = 0.7          # how much of a card's normal is the tree's shape as a whole, the rest its surface's own
 LIFT = 0.4           # how far the whole's normal tips up from level (a cone's side)
 SHADE = 0.85         # how much of the tree's own shade is painted into its cards' colour
@@ -115,10 +116,10 @@ def _read(path, width, height):
     return pixels.reshape(height, width, 4)
 
 
-def _bleed(values, filled):
-    """Carries `values` out from the texels that are `filled` into those that aren't, BLEED texels far."""
+def _bleed(values, filled, texels=BLEED):
+    """Carries `values` out from the texels that are `filled` into those that aren't, `texels` far."""
     values, filled = values.copy(), filled.copy()
-    for _ in range(BLEED):
+    for _ in range(texels):
         total, count = np.zeros_like(values), np.zeros(filled.shape, np.float32)
         for axis in (0, 1):
             for step in (-1, 1):
@@ -148,10 +149,11 @@ def _srgb(linear):
     return np.where(linear <= 0.0031308, linear * 12.92, 1.055 * np.power(linear, 1.0 / 2.4) - 0.055)
 
 
-def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None):
+def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None, size=ATLAS):
     """Pictures `tree` (an object standing on its pivot, its footprint centred on it, in metres) and makes its cards.
 
-    Writes the three maps into `out` and, with `preview`, a picture of the colour map over grey to look at. Returns the
+    Writes the three maps into `out` (`size` px square: model.json "cards_atlas", for a plant too small to want ATLAS)
+    and, with `preview`, a picture of the colour map over grey to look at. Returns the
     cards (an object named for Forge, linked to `scene`, to export with the tree's other levels) and what was made.
     """
     co = np.empty(len(tree.data.vertices) * 3); tree.data.vertices.foreach_get("co", co); co = co.reshape(-1, 3)
@@ -160,7 +162,7 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
     rights = [Vector((0, 0, 1)).cross(way) for way in ways]
     # One half-width for every card: the farthest the tree reaches to a side in any of the pictures.
     reach = float(max(np.abs(co @ np.array(right)).max() for right in rights))
-    tile_w, tile_h = ATLAS // COLUMNS, ATLAS // ROWS
+    tile_w, tile_h = size // COLUMNS, size // ROWS
     frame_h = max(height, 2.0 * reach * tile_h / tile_w) / (1.0 - 2.0 * MARGIN)
     frame_w = frame_h * tile_w / tile_h
     foot = MARGIN * frame_h                      # the frame's lower edge lies this far under the pivot
@@ -184,7 +186,7 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
     scene.cycles.samples, scene.cycles.use_denoising = SAMPLES, False
 
     passes = {"colour": _colour_material(colour_image, reach), "normal": _normal_material()}
-    atlas = {name: np.zeros((ATLAS, ATLAS, 4), np.float32) for name in passes}
+    atlas = {name: np.zeros((size, size, 4), np.float32) for name in passes}
     materials = list(tree.data.materials)
     scratch = os.path.join(out, "_card.exr")
     try:
@@ -218,7 +220,8 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
     covered = alpha > 1e-3
     safe = np.where(covered, alpha, 1.0)[..., None]
     plain = np.where(covered[..., None], atlas["colour"][..., :3] / safe, 0.0)
-    colour = _srgb(_bleed(plain, covered))
+    bleed = max(BLEED * size // ATLAS, 4)
+    colour = _srgb(_bleed(plain, covered, bleed))
     normal = np.where(covered[..., None], atlas["normal"][..., :3] / safe, 0.5) * 2.0 - 1.0
     # Blender's camera looks down its own -Z or the shader's +Z, by version: what faces the camera must come out +Z.
     if float(normal[..., 2][covered].mean()) < 0.0:
@@ -226,7 +229,7 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
     normal[..., 2] = np.maximum(normal[..., 2], 0.05)
     normal /= np.linalg.norm(normal, axis=-1, keepdims=True)
     flat = np.broadcast_to(np.array([0.0, 0.0, 1.0], np.float32), normal.shape)
-    normal = _bleed(np.where(covered[..., None], normal, flat), covered) * 0.5 + 0.5
+    normal = _bleed(np.where(covered[..., None], normal, flat), covered, bleed) * 0.5 + 0.5
 
     stem = os.path.join(out, f"{title}_{PART}")
     _save(np.dstack([colour, alpha]), stem + "_BaseColor.png", colour=True)
@@ -244,8 +247,8 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
         start = len(verts)
         for side, lift in ((-1, 0.0), (1, 0.0), (1, height), (-1, height)):
             verts.append(tuple(right * (side * reach) + Vector((0.0, 0.0, lift))))
-            u = (column + 0.5 + side * half_u) * tile_w / ATLAS
-            v = (row + (high_v if lift else low_v)) * tile_h / ATLAS
+            u = (column + 0.5 + side * half_u) * tile_w / size
+            v = (row + (high_v if lift else low_v)) * tile_h / size
             uvs.append((u, v))
         faces.append((start, start + 1, start + 2, start + 3))
     mesh = bpy.data.meshes.new(f"{title}_{PART}_LOD{level}")
@@ -263,7 +266,7 @@ def bake(scene, tree, colour_image, title, level, out, smoothness, preview=None)
         column, row = view % COLUMNS, view // COLUMNS
         left[row * tile_h:(row + 1) * tile_h, column * tile_w:column * tile_w + tile_w // 2] = True
     packed_x = normal[..., 0] * 2.0 - 1.0
-    report = {"views": VIEWS, "atlas": ATLAS, "triangles": 2 * VIEWS, "size_m": [round(2.0 * reach, 2), round(height, 2)],
+    report = {"views": VIEWS, "atlas": size, "triangles": 2 * VIEWS, "size_m": [round(2.0 * reach, 2), round(height, 2)],
               "covered": round(float(covered.mean()), 3),
               "normal_x_left_right": [round(float(packed_x[covered & left].mean()), 3), round(float(packed_x[covered & ~left].mean()), 3)]}
     return cards, report

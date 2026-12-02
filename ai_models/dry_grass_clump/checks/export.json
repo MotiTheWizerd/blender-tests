@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "DryGrassClump_LOD0": 6000,
-  "DryGrassClump_LOD1": 3000
+  "DryGrassClump_LOD1": 3000,
+  "DryGrassClump_Cards_LOD2": 12
  },
  "colliders": {
   "DryGrassClump_Body_COL": 174
@@ -22,5 +23,19 @@
    "bend_m": 0.1,
    "flutter_m": 0.05
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   1.22,
+   1.0
+  ],
+  "covered": 0.16,
+  "normal_x_left_right": [
+   -0.666,
+   0.654
+  ]
  }
 }

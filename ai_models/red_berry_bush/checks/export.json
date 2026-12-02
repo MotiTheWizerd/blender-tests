@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "RedBerryBush_LOD0": 12000,
-  "RedBerryBush_LOD1": 4800
+  "RedBerryBush_LOD1": 4800,
+  "RedBerryBush_Cards_LOD2": 12
  },
  "colliders": {
   "RedBerryBush_Body_COL": 124
@@ -22,5 +23,19 @@
    "bend_m": 0.079,
    "flutter_m": 0.05
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   1.44,
+   1.4
+  ],
+  "covered": 0.308,
+  "normal_x_left_right": [
+   -0.614,
+   0.601
+  ]
  }
 }

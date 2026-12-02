@@ -177,7 +177,9 @@ if C.spec.get("walk_through"):
     forge["walkThrough"] = True
 
 # model.json "cards": true (far_cards.py): the tree's last level, six flat pictures of it, which only lean with the
-# wind. "lod_heights": the share of the screen's height under which each level gives way to the next (the last is
+# wind ("cards_atlas": the size of their maps, 1024 unless it says). A plant that is no tree has them too (2026-12-02):
+# Forge's ground cover grows plants by the hundred, a few triangles each past the first meters; it says its own
+# "lod_heights", since CARD_HEIGHTS are a forest's. "lod_heights": the share of the screen's height under which each level gives way to the next (the last is
 # culled as every model is); a tree with cards steps down sooner than Forge's own spread, since a forest is thousands
 # of them. CARD_HEIGHTS, by how many levels it has: with its full mesh alone ("lods": []) the cards take over under
 # half the screen's height; with a coarser mesh between, that one from 0.6 and the cards under a quarter.
@@ -187,7 +189,8 @@ if C.spec.get("cards"):
     bsdf = next(n for n in material.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
     smooth = 1.0 - C.spec.get("roughness", bsdf.inputs["Roughness"].default_value)
     cards, extras["cards"] = far_cards.bake(scene, lod0, bsdf.inputs["Base Color"].links[0].from_node.image, Title, len(drawn), OUT,
-                                             smooth, preview=C.checks("export_cards.png"))
+                                             smooth, preview=C.checks("export_cards.png"),
+                                             size=C.spec.get("cards_atlas", far_cards.ATLAS))
     if WIND:
         wind.paint(cards.data, {"bend": WIND.get("bend", 0.0)}, shape)
     drawn.append(cards)

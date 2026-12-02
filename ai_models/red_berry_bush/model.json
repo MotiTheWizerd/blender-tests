@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A bush heavy with clusters of red berries, a hawthorn or a rowan, from Tripo (Moti, 2026-12-01, the fourth batch for the golden-hour crossroads): glossy leaves, each a sheet (1,071 shells, 43,370 triangles), colour 8192 only. It came on a mound of soil and moss, dropped. 1.4 m tall, chosen.",
  "height": 1.4,
  "triangles": 12000,

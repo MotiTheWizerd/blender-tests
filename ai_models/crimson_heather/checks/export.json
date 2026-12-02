@@ -7,7 +7,8 @@
   0.6
  ],
  "triangles": {
-  "CrimsonHeather_LOD0": 8000
+  "CrimsonHeather_LOD0": 8000,
+  "CrimsonHeather_Cards_LOD1": 12
  },
  "colliders": {
   "CrimsonHeather_Body_COL": 232
@@ -17,5 +18,19 @@
    "bend_m": 0.03,
    "flutter_m": 0.03
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.75,
+   0.6
+  ],
+  "covered": 0.265,
+  "normal_x_left_right": [
+   -0.585,
+   0.578
+  ]
  }
 }

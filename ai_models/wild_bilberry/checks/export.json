@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "WildBilberry_LOD0": 10000,
-  "WildBilberry_LOD1": 5000
+  "WildBilberry_LOD1": 5000,
+  "WildBilberry_Cards_LOD2": 12
  },
  "colliders": {
   "WildBilberry_Body_COL": 212
@@ -22,5 +23,19 @@
    "bend_m": 0.04,
    "flutter_m": 0.04
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   1.07,
+   0.6
+  ],
+  "covered": 0.198,
+  "normal_x_left_right": [
+   -0.602,
+   0.578
+  ]
  }
 }

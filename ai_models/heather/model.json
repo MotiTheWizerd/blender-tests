@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "lods": [0.4], "lods_about": "One coarser mesh; the cards stand in for the 12% one it had (2026-12-02).", "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A heather from Tripo (Moti, 2026-11-30, \"heather plant 3d model\"): olive-brown sprigs with pink flower spikes. A coarse model: 6,400 triangles of flat painted slabs (Tripo low-poly export), which read as heather from a few metres and as folded paper up close. It came on a disc of soil, dropped. 0.45 m tall, chosen.",
  "height": 0.45,
  "drop_ground": true,

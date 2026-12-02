@@ -9,7 +9,7 @@
  "triangles": {
   "Heather_LOD0": 6000,
   "Heather_LOD1": 2400,
-  "Heather_LOD2": 720
+  "Heather_Cards_LOD2": 12
  },
  "colliders": {
   "Heather_Body_COL": 184
@@ -22,10 +22,20 @@
   "Heather_LOD1": {
    "bend_m": 0.03,
    "flutter_m": 0.025
-  },
-  "Heather_LOD2": {
-   "bend_m": 0.03,
-   "flutter_m": 0.025
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.77,
+   0.45
+  ],
+  "covered": 0.176,
+  "normal_x_left_right": [
+   -0.569,
+   0.553
+  ]
  }
 }

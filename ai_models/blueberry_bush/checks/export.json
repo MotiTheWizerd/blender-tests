@@ -8,7 +8,8 @@
  ],
  "triangles": {
   "BlueberryBush_LOD0": 12000,
-  "BlueberryBush_LOD1": 4800
+  "BlueberryBush_LOD1": 4800,
+  "BlueberryBush_Cards_LOD2": 12
  },
  "colliders": {
   "BlueberryBush_Body_COL": 210
@@ -22,5 +23,19 @@
    "bend_m": 0.06,
    "flutter_m": 0.04
   }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.88,
+   0.8
+  ],
+  "covered": 0.292,
+  "normal_x_left_right": [
+   -0.647,
+   0.626
+  ]
  }
 }

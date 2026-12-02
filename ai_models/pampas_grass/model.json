@@ -1,6 +1,8 @@
 {
  "kind": "still",
  "walk_through": true,
+ "cards": true, "cards_atlas": 512, "lod_heights": [0.15, 0.1],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height (a twentieth, at Forge's bias): Forge's ground cover grows it by the hundred (Moti, 2026-12-02: \"yes, do the cards\"), and a hand-placed one is the same plant up close.",
  "about": "A clump of pampas grass from Tripo (Moti, 2026-12-01, the second batch for the golden-hour crossroads): tall blades under feathery cream plumes (387 shells, 39,021 triangles), colour 8192 only. It came on a disc of soil, a shell of its own, dropped. 1.8 m tall, chosen.",
  "height": 1.8,
  "triangles": 8000,
