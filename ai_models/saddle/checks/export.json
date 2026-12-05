@@ -1,0 +1,18 @@
+{
+ "length": 0.75,
+ "scale": 1.0,
+ "size_m": [
+  0.74,
+  0.75,
+  0.62
+ ],
+ "triangles": {
+  "Saddle_LOD0": 8000,
+  "Saddle_LOD1": 3200,
+  "Saddle_LOD2": 960
+ },
+ "colliders": {
+  "Saddle_Body_COL": 240
+ },
+ "seat": 0.127
+}

@@ -60,6 +60,12 @@ co = np.empty(len(mesh.vertices) * 3); mesh.vertices.foreach_get("co", co); co =
 k = C.spec["height"] / (co[:, 2].max() - co[:, 2].min()) if "height" in C.spec else LENGTH / (co[:, 1].max() - co[:, 1].min())
 centre = (co.min(0) + co.max(0)) / 2
 mesh.transform(Matrix.Scale(k, 4) @ Matrix.Translation((-centre[0], -centre[1], -co[:, 2].min())))
+# model.json "pivot" (optional, [across, along, up] metres from there, as sized): where its pivot goes instead, for a
+# thing whose pivot says where it is held or worn. Forge stands every model on its footprint's middle whatever its
+# pivot (Build Models) and holds it by its pivot (ModelGrip): a saddle's is the top of its underside under the middle
+# of its seat, which lies on its horse's back where the rider sits.
+if C.spec.get("pivot"):
+    mesh.transform(Matrix.Translation([-p for p in C.spec["pivot"]]))
 mesh.update()
 
 if TREE:
@@ -175,6 +181,19 @@ if C.spec.get("walk_through"):
     if TREE or ROCK:
         raise RuntimeError(f'{NAME}: a {C.spec["kind"]} stands in the way: it is not "walk_through"')
     forge["walkThrough"] = True
+
+# model.json "seat": true: something ridden on (a saddle, its pivot where it lies on its mount's back). How far over
+# its pivot its rider sits, the top of its seat straight above the pivot, goes to Forge, which seats the rider that much
+# higher on a mount wearing it.
+if C.spec.get("seat"):
+    from mathutils.bvhtree import BVHTree
+    tree = BVHTree.FromPolygons([v.co for v in lod0.data.vertices], [p.vertices for p in lod0.data.polygons])
+    top = max(v.co.z for v in lod0.data.vertices) + 1.0
+    hit = tree.ray_cast(Vector((0.0, 0.0, top)), Vector((0.0, 0.0, -1.0)))[0]
+    if hit is None or hit.z <= 0.0:
+        raise RuntimeError(f'{NAME}: "seat", but nothing of it stands above its pivot')
+    forge["seat"] = round(hit.z, 3)
+    extras["seat"] = forge["seat"]
 
 # model.json "cards": true (far_cards.py): the tree's last level, six flat pictures of it, which only lean with the
 # wind ("cards_atlas": the size of their maps, 1024 unless it says). A plant that is no tree has them too (2026-12-02):

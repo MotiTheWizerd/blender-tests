@@ -1,0 +1,70 @@
+{
+ "objects": [
+  {
+   "name": "tripo_node_b9b67c02-0b44-4545-9104-e55de5338312",
+   "vertices": 11646,
+   "welded_vertices": 9967,
+   "faces": 19930,
+   "triangles": 19930,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "tripo_material_b9b67c02-0b44-4545-9104-e55de5338312"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    9967
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  }
+ ],
+ "materials": [
+  {
+   "name": "tripo_material_b9b67c02-0b44-4545-9104-e55de5338312",
+   "maps": {
+    "Base Color": "leather_horse_saddle_3d_model_basecolor.jpg",
+    "Color": "leather_horse_saddle_3d_model_normal.png"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "leather_horse_saddle_3d_model_basecolor.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "sRGB"
+  },
+  {
+   "name": "leather_horse_saddle_3d_model_normal.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "Non-Color"
+  },
+  {
+   "name": "leather_horse_saddle_3d_model_rm.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "colorspace": "Non-Color"
+  }
+ ],
+ "size_m": [
+  0.75,
+  0.507,
+  0.619
+ ],
+ "min": [
+  -0.375,
+  -0.254,
+  0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

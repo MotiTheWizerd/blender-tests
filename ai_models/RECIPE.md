@@ -72,6 +72,17 @@ heather, flowers, ivy and the heap of leaves stand in nobody's way. The model ke
 still meet and whoever walks, looks, strikes or shoots passes through. Every new plant that is no tree says it; a
 tree (its trunk), a stump, a log and a rock don't.
 
+**Worn by something of Forge's** (`saddle`, 2026-12-05, Moti: "horses can be with or without a saddle"): a still made
+to fit another model. `"stretch"` ([across, along, up], after the `"turn"`; reduce.py) widens it to what wears it: the
+AI's saddle was made for a narrower back than Forge's horse, so 1.45 across (measured by cross-sections of both, the
+horse inside its thick pad where they meet, never through its outside). `"pivot"` ([across, along, up] metres from
+the footprint's middle at its lowest point, as sized; export.py) puts its pivot where it is worn: Forge stands every
+model on its footprint's middle whatever its pivot, and hangs what is worn by its pivot (ModelGrip), so the saddle's
+is the top of its underside under its seat's middle, which lies on the horse's back at its seat. `"seat": true`
+(export.py) measures its seat's top straight over the pivot (0.127 m) into `<Name>.json` `"seat"`: a rider sits that
+much higher on a horse wearing it. **LOOK** on the animal (Forge's `Content/Animals/<Name>/<Name>.fbx` and the export,
+the pivot at the animal's seat): from the side, the front and behind, nothing of the animal shows through it.
+
 **Far cards** (`"cards": true`, a tree; `far_cards.py`): the tree's last level, six flat pictures of it taken every
 60 degrees (Cycles, no light: its colour in its own shade, alpha where it isn't, and normals mostly of its shape as
 a whole, so a far tree is lit as one soft body), each on a card through its axis facing where it was taken from, two

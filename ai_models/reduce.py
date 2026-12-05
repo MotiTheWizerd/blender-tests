@@ -50,6 +50,12 @@ high.data.transform(high.matrix_world)       # the glTF's root baked in; the mes
 if C.spec.get("turn"):
     from mathutils import Matrix
     high.data.transform(Matrix.Rotation(math.radians(C.spec["turn"]), 4, "Z"))
+# model.json "stretch" (optional, [across, along, up] factors, after the turn): a model made to fit something of
+# Forge's is stretched to it here, so every later step sees it as it will be. The saddle (2026-12-05): 1.45 across,
+# its inside to the horse's back, which is broader than the AI made the saddle for.
+if C.spec.get("stretch"):
+    from mathutils import Matrix
+    high.data.transform(Matrix.Diagonal((*C.spec["stretch"], 1.0)))
 high.parent = None
 high.matrix_world.identity()
 for o in list(scene.objects):
