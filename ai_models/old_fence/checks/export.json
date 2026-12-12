@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.031,
+ "size_m": [
+  2.03,
+  0.24,
+  1.25
+ ],
+ "triangles": {
+  "OldFence_LOD0": 3999,
+  "OldFence_LOD1": 1598,
+  "OldFence_LOD2": 1386
+ },
+ "colliders": {
+  "OldFence_Body_COL": 238
+ }
+}

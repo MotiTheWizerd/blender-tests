@@ -1,0 +1,17 @@
+{
+ "length": 1.5,
+ "scale": 1.532,
+ "size_m": [
+  0.91,
+  1.5,
+  0.92
+ ],
+ "triangles": {
+  "BarkLog_LOD0": 5000,
+  "BarkLog_LOD1": 2000,
+  "BarkLog_LOD2": 600
+ },
+ "colliders": {
+  "BarkLog_Body_COL": 240
+ }
+}

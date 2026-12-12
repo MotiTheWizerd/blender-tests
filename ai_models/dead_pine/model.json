@@ -1,0 +1,13 @@
+{
+ "kind": "tree",
+ "about": "A dead conifer still standing, from Tripo (Moti, 2026-12-12, 'dead tree 3d model'): a straight bare trunk, broken branch stubs, a few hanging dead twigs, no needles (one closed shell, 47,248 triangles), colour, normal and surface maps at 2048. 11 m tall, chosen. Its low export (4,780 triangles, 'dead tree 3d model(1)') was left out: the same tree.",
+ "height": 11,
+ "triangles": 10000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height. No coarser mesh between, as the spruces.",
+ "wind": {"bend": 0.06, "flutter": 0.08},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
+}

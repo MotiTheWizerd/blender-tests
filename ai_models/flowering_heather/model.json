@@ -1,0 +1,28 @@
+{
+ "kind": "still",
+ "walk_through": true,
+ "about": "A low shrub in berry, from Tripo (Moti, 2026-12-12, 'flowering heather 3d model'): bare brown sprigs fanning out, hung with red berries and a few rusty leaves (184 shells, 10,254 triangles of painted slabs), colour 8192 only. It came on a disc of soil over a grey stone, dropped. 0.6 m tall, chosen.",
+ "height": 0.6,
+ "drop_ground": {
+  "low": 0.3
+ },
+ "triangles": 6000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [
+  0.4
+ ],
+ "cards": true,
+ "cards_atlas": 512,
+ "lod_heights": [
+  0.15,
+  0.1
+ ],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height, as every plant grown by the hundred.",
+ "wind": {
+  "bend": 0.04,
+  "flutter": 0.03
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them.",
+ "drop_ground_about": "Its disc of soil is one shell 0.84 by 0.93 of the footprint that ends 27% up (a mound, higher than the 25% a disc may reach by default)."
+}

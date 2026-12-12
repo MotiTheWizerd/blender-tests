@@ -1,0 +1,15 @@
+{
+ "triangles_target": 6000,
+ "bake_size": 2048,
+ "closed": {
+  "open_edges": 0,
+  "rims": 0,
+  "still_open": 0
+ },
+ "triangles_source": 49170,
+ "decimate_s": 0.4,
+ "triangles": 6000,
+ "colour_bake_s": 5.0,
+ "bake_s": 5.2,
+ "total_s": 18.9
+}

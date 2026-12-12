@@ -1,0 +1,41 @@
+{
+ "length": 12.0,
+ "scale": 1.121,
+ "size_m": [
+  1.12,
+  1.12,
+  0.6
+ ],
+ "triangles": {
+  "FloweringHeather_LOD0": 5999,
+  "FloweringHeather_LOD1": 4576,
+  "FloweringHeather_Cards_LOD2": 12
+ },
+ "colliders": {
+  "FloweringHeather_Body_COL": 142
+ },
+ "wind": {
+  "FloweringHeather_LOD0": {
+   "bend_m": 0.04,
+   "flutter_m": 0.03
+  },
+  "FloweringHeather_LOD1": {
+   "bend_m": 0.04,
+   "flutter_m": 0.03
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   1.3,
+   0.6
+  ],
+  "covered": 0.112,
+  "normal_x_left_right": [
+   -0.642,
+   0.621
+  ]
+ }
+}

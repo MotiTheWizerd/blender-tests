@@ -1,0 +1,13 @@
+{
+ "kind": "tree",
+ "about": "A Scots pine from Tripo (Moti, 2026-12-12, 'pine tree 3d model', one of twenty new models among seventy he gave for the Unreal fjord): a tall bare trunk with stubs of dead branches, the crown a few heavy masses of needles (27 shells, 48,532 triangles), colour, normal and surface maps at 2048, no soil under it. 14 m tall, chosen (a grown pine; the spruces are 18).",
+ "height": 14,
+ "triangles": 12000,
+ "bake_size": 2048,
+ "roughness": 0.92,
+ "lods": [],
+ "cards": true,
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py), which it gives way to under half the screen's height. No coarser mesh between, as the spruces.",
+ "wind": {"bend": 0.4, "flutter": 0.2},
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
+}
