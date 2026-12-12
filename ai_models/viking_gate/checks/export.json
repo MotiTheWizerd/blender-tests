@@ -1,0 +1,19 @@
+{
+ "length": 12.0,
+ "scale": 7.141,
+ "size_m": [
+  6.86,
+  3.45,
+  7.0
+ ],
+ "triangles": {
+  "VikingGate_LOD0": 40000,
+  "VikingGate_LOD1": 16000,
+  "VikingGate_LOD2": 4800
+ },
+ "colliders": {
+  "VikingGate_Part0_COL": 240,
+  "VikingGate_Part1_COL": 192,
+  "VikingGate_Part2_COL": 104
+ }
+}

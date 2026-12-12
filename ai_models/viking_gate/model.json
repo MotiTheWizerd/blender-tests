@@ -1,0 +1,12 @@
+{
+ "kind": "building",
+ "about": "A carved Viking gatehouse from Tripo (Moti, 2026-12-12, 'viking wooden gate 3d model'): a tall gabled tower in stave-church timber over a round arch with a closed plank door, a lower roofed porch with railings to each side, shingle roofs, dragon-head finials (6 shells, 46,906 triangles), colour 8192, normal and surface maps 4096. The door is part of the model: it stands shut. 7 m tall, chosen (the door about 2.4 m), so 6.9 m wide and 3.4 m deep. A rougher try of the same gate ('viking gate 3d model', 405 shells, colour only) was left out.",
+ "height": 7,
+ "triangles": 40000,
+ "hulls": [0.42, 0.68],
+ "hulls_about": "Slabs of its height: the porches and posts, the porch roofs, the tower's roof.",
+ "uv_seams": 1,
+ "bake_size": 2048,
+ "turn": -90,
+ "turn_about": "It came with its broad face, the arch and the door, toward +X; turned to face -Y, as Forge's buildings do."
+}

@@ -1,0 +1,11 @@
+{
+ "triangles_target": 40000,
+ "bake_size": 2048,
+ "uv_seams": 1.0,
+ "seam_vertices": 7530,
+ "triangles_source": 46906,
+ "decimate_s": 0.1,
+ "triangles": 40000,
+ "bake_s": 3.7,
+ "total_s": 11.2
+}

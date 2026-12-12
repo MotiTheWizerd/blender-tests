@@ -1,0 +1,18 @@
+{
+ "length": 12.0,
+ "scale": 9.926,
+ "size_m": [
+  9.75,
+  7.89,
+  7.8
+ ],
+ "triangles": {
+  "BrickCottage_LOD0": 40000,
+  "BrickCottage_LOD1": 16000
+ },
+ "colliders": {
+  "BrickCottage_Part0_COL": 194,
+  "BrickCottage_Part1_COL": 184,
+  "BrickCottage_Part2_COL": 98
+ }
+}

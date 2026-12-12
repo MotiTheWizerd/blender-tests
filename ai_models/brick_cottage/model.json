@@ -1,0 +1,19 @@
+{
+ "kind": "building",
+ "about": "An old cottage from Tripo (Moti, 2026-12-12, 'old cottage 3d model(1)'): brick and peeling plaster on a rubble stone base, a half-timbered gable, a mossy clay-tile roof with one dormer, a brick chimney, a plank door, a barrel and a length of fence against the wall (8 shells, 47,686 triangles), colour 8192, normal and surface maps 4096. Sized by the door: a quarter of its height to the chimney's top, so 7.8 m tall for a 2 m door, 9.7 m long and 7.9 m deep. Two rougher tries of the same cottage ('medieval cottage', 'old cottage', colour only, hundreds of shells) were left out.",
+ "height": 7.8,
+ "triangles": 40000,
+ "hulls": [
+  0.42,
+  0.72
+ ],
+ "hulls_about": "Slabs of its height: the walls, the roof, the ridge and the chimney.",
+ "uv_seams": 1,
+ "bake_size": 2048,
+ "turn": -90,
+ "turn_about": "It came with its door toward +X; turned to face -Y, as Forge's buildings do.",
+ "lods": [
+  0.4
+ ],
+ "lods_about": "One coarser mesh: at 12% its walls fell into a tangle of long triangles (export_lods.jpg, 2026-12-12)."
+}
