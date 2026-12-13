@@ -1,0 +1,24 @@
+{
+ "kind": "still",
+ "walk_through": true,
+ "cards": true,
+ "cards_atlas": 512,
+ "lod_heights": [
+  0.15,
+  0.1
+ ],
+ "cards_about": "Its far level: six flat pictures of it (far_cards.py, a 512 atlas), which it gives way to under a tenth of the screen's height: Forge's ground cover grows it by the hundred, and a hand-placed one is the same plant up close.",
+ "about": "A rounded bush of broad leaves and white flowers from Tripo (Moti, 2026-12-13, made for the meadows and the shore, 'white flower bush 3d model.glb'). 0.8 m tall, chosen.",
+ "height": 0.8,
+ "triangles": 8000,
+ "bake_size": 2048,
+ "roughness": 0.9,
+ "lods": [
+  0.4
+ ],
+ "wind": {
+  "bend": 0.05,
+  "flutter": 0.035
+ },
+ "wind_about": "How far its top leans and its tips bob in a fresh breeze (6 m/s), metres; Forge's foliage shader moves it by them."
+}

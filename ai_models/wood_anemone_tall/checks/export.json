@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 0.306,
+ "size_m": [
+  0.13,
+  0.18,
+  0.3
+ ],
+ "triangles": {
+  "WoodAnemoneTall_LOD0": 4000,
+  "WoodAnemoneTall_Cards_LOD1": 12
+ },
+ "colliders": {
+  "WoodAnemoneTall_Body_COL": 126
+ },
+ "wind": {
+  "WoodAnemoneTall_LOD0": {
+   "bend_m": 0.025,
+   "flutter_m": 0.02
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.17,
+   0.3
+  ],
+  "covered": 0.189,
+  "normal_x_left_right": [
+   -0.625,
+   0.637
+  ]
+ }
+}

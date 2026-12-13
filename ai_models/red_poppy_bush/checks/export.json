@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 0.719,
+ "size_m": [
+  0.55,
+  0.64,
+  0.7
+ ],
+ "triangles": {
+  "RedPoppyBush_LOD0": 6000,
+  "RedPoppyBush_Cards_LOD1": 12
+ },
+ "colliders": {
+  "RedPoppyBush_Body_COL": 174
+ },
+ "wind": {
+  "RedPoppyBush_LOD0": {
+   "bend_m": 0.06,
+   "flutter_m": 0.04
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.64,
+   0.7
+  ],
+  "covered": 0.395,
+  "normal_x_left_right": [
+   -0.561,
+   0.56
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "length": 1.8,
+ "scale": 1.83,
+ "size_m": [
+  1.7,
+  1.8,
+  0.58
+ ],
+ "triangles": {
+  "SeaweedRock_LOD0": 6000,
+  "SeaweedRock_LOD1": 2400,
+  "SeaweedRock_LOD2": 720
+ },
+ "colliders": {
+  "SeaweedRock_Body_COL": 170
+ }
+}

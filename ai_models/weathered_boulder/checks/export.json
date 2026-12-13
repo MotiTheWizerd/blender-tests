@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.878,
+ "size_m": [
+  2.71,
+  2.88,
+  1.3
+ ],
+ "triangles": {
+  "WeatheredBoulder_LOD0": 5999,
+  "WeatheredBoulder_LOD1": 2399,
+  "WeatheredBoulder_LOD2": 719
+ },
+ "colliders": {
+  "WeatheredBoulder_Body_COL": 240
+ }
+}

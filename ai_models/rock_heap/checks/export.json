@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.158,
+ "size_m": [
+  2.16,
+  2.09,
+  1.2
+ ],
+ "triangles": {
+  "RockHeap_LOD0": 5999,
+  "RockHeap_LOD1": 2399,
+  "RockHeap_LOD2": 719
+ },
+ "colliders": {
+  "RockHeap_Body_COL": 240
+ }
+}

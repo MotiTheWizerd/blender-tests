@@ -1,0 +1,70 @@
+{
+ "objects": [
+  {
+   "name": "tripo_node_b8359457-8dcc-4d81-8873-d4dd91f43644",
+   "vertices": 10819,
+   "welded_vertices": 7197,
+   "faces": 14610,
+   "triangles": 14610,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "tripo_mat_b8359457-8dcc-4d81-8873-d4dd91f43644"
+   ],
+   "shells": 1,
+   "biggest_shells": [
+    7197
+   ],
+   "open_edges": 0,
+   "non_manifold_edges": 0
+  }
+ ],
+ "materials": [
+  {
+   "name": "tripo_mat_b8359457-8dcc-4d81-8873-d4dd91f43644",
+   "maps": {
+    "Base Color": "tripo_image_b8359457-8dcc-4d81-8873-d4dd91f43644_0",
+    "Color": "NormalGL_21401914-d30b-4acc-a530-28406b3d2651"
+   }
+  }
+ ],
+ "images": [
+  {
+   "name": "NormalGL_21401914-d30b-4acc-a530-28406b3d2651",
+   "size": [
+    4096,
+    4096
+   ],
+   "colorspace": "Non-Color"
+  },
+  {
+   "name": "tripo_image_b8359457-8dcc-4d81-8873-d4dd91f43644_0",
+   "size": [
+    4096,
+    4096
+   ],
+   "colorspace": "sRGB"
+  },
+  {
+   "name": "tripo_image_b8359457-8dcc-4d81-8873-d4dd91f43644_1",
+   "size": [
+    4096,
+    4096
+   ],
+   "colorspace": "Non-Color"
+  }
+ ],
+ "size_m": [
+  0.274,
+  0.46,
+  0.981
+ ],
+ "min": [
+  -0.138,
+  -0.23,
+  0.0
+ ],
+ "armatures": [],
+ "animations": []
+}

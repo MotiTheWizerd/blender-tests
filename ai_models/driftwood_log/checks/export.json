@@ -1,0 +1,17 @@
+{
+ "length": 2.6,
+ "scale": 2.6,
+ "size_m": [
+  2.02,
+  2.6,
+  1.57
+ ],
+ "triangles": {
+  "DriftwoodLog_LOD0": 5000,
+  "DriftwoodLog_LOD1": 2000,
+  "DriftwoodLog_LOD2": 599
+ },
+ "colliders": {
+  "DriftwoodLog_Body_COL": 184
+ }
+}

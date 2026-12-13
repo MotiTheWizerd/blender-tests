@@ -1,0 +1,7 @@
+{
+ "kind": "rock",
+ "about": "A blocky mountain rock of stacked layers from Tripo (Moti, 2026-12-13, made for the meadows and the shore, 'mountain rock 3d model.glb'), a shape alone: no colour, no UVs, drawn by Forge's one rock material as every rock is (Moti's rock kit: a few shapes, turned, sized and re-skinned). 4.0 m tall, chosen.",
+ "height": 4.0,
+ "triangles": 8000,
+ "bake_size": 2048
+}

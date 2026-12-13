@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 2.845,
+ "size_m": [
+  2.85,
+  2.84,
+  1.8
+ ],
+ "triangles": {
+  "FracturedBoulder_LOD0": 6000,
+  "FracturedBoulder_LOD1": 2400,
+  "FracturedBoulder_LOD2": 720
+ },
+ "colliders": {
+  "FracturedBoulder_Body_COL": 240
+ }
+}

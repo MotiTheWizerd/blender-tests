@@ -1,0 +1,17 @@
+{
+ "length": 1.6,
+ "scale": 1.6,
+ "size_m": [
+  0.8,
+  1.6,
+  0.41
+ ],
+ "triangles": {
+  "DriftwoodBranch_LOD0": 4000,
+  "DriftwoodBranch_LOD1": 1600,
+  "DriftwoodBranch_LOD2": 480
+ },
+ "colliders": {
+  "DriftwoodBranch_Body_COL": 204
+ }
+}

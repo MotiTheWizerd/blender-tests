@@ -1,0 +1,17 @@
+{
+ "length": 1.2,
+ "scale": 1.199,
+ "size_m": [
+  0.89,
+  1.2,
+  0.24
+ ],
+ "triangles": {
+  "Seaweed_LOD0": 4000,
+  "Seaweed_LOD1": 1599,
+  "Seaweed_LOD2": 556
+ },
+ "colliders": {
+  "Seaweed_Body_COL": 154
+ }
+}

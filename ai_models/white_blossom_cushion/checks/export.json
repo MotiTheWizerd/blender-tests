@@ -1,0 +1,41 @@
+{
+ "length": 12.0,
+ "scale": 0.738,
+ "size_m": [
+  0.67,
+  0.72,
+  0.45
+ ],
+ "triangles": {
+  "WhiteBlossomCushion_LOD0": 8000,
+  "WhiteBlossomCushion_LOD1": 3200,
+  "WhiteBlossomCushion_Cards_LOD2": 12
+ },
+ "colliders": {
+  "WhiteBlossomCushion_Body_COL": 244
+ },
+ "wind": {
+  "WhiteBlossomCushion_LOD0": {
+   "bend_m": 0.03,
+   "flutter_m": 0.025
+  },
+  "WhiteBlossomCushion_LOD1": {
+   "bend_m": 0.029,
+   "flutter_m": 0.025
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.72,
+   0.45
+  ],
+  "covered": 0.25,
+  "normal_x_left_right": [
+   -0.532,
+   0.525
+  ]
+ }
+}

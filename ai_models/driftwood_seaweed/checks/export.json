@@ -1,0 +1,17 @@
+{
+ "length": 2.0,
+ "scale": 2.11,
+ "size_m": [
+  1.25,
+  2.0,
+  0.77
+ ],
+ "triangles": {
+  "DriftwoodSeaweed_LOD0": 6000,
+  "DriftwoodSeaweed_LOD1": 5264,
+  "DriftwoodSeaweed_LOD2": 5264
+ },
+ "colliders": {
+  "DriftwoodSeaweed_Body_COL": 118
+ }
+}

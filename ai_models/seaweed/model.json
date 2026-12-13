@@ -1,0 +1,9 @@
+{
+ "kind": "still",
+ "about": "A heap of washed-up seaweed from Tripo (Moti, 2026-12-13, made for the meadows and the shore, 'seaweed 3d model.glb'). 1.2 m long, chosen.",
+ "length": 1.2,
+ "triangles": 4000,
+ "bake_size": 2048,
+ "roughness": 0.85,
+ "walk_through": true
+}

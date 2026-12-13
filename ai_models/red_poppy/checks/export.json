@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 0.561,
+ "size_m": [
+  0.23,
+  0.25,
+  0.55
+ ],
+ "triangles": {
+  "RedPoppy_LOD0": 3000,
+  "RedPoppy_Cards_LOD1": 12
+ },
+ "colliders": {
+  "RedPoppy_Body_COL": 238
+ },
+ "wind": {
+  "RedPoppy_LOD0": {
+   "bend_m": 0.07,
+   "flutter_m": 0.03
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.29,
+   0.55
+  ],
+  "covered": 0.195,
+  "normal_x_left_right": [
+   -0.578,
+   0.6
+  ]
+ }
+}

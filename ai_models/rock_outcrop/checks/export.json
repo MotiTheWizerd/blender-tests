@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 7.762,
+ "size_m": [
+  6.04,
+  7.76,
+  5.0
+ ],
+ "triangles": {
+  "RockOutcrop_LOD0": 8000,
+  "RockOutcrop_LOD1": 3200,
+  "RockOutcrop_LOD2": 960
+ },
+ "colliders": {
+  "RockOutcrop_Body_COL": 240
+ }
+}

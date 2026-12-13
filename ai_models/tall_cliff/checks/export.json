@@ -1,0 +1,17 @@
+{
+ "length": 12.0,
+ "scale": 12.916,
+ "size_m": [
+  10.19,
+  12.9,
+  9.0
+ ],
+ "triangles": {
+  "TallCliff_LOD0": 7999,
+  "TallCliff_LOD1": 3199,
+  "TallCliff_LOD2": 959
+ },
+ "colliders": {
+  "TallCliff_Body_COL": 240
+ }
+}

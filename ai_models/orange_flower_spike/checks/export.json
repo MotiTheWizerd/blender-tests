@@ -1,0 +1,36 @@
+{
+ "length": 12.0,
+ "scale": 0.917,
+ "size_m": [
+  0.25,
+  0.42,
+  0.9
+ ],
+ "triangles": {
+  "OrangeFlowerSpike_LOD0": 6000,
+  "OrangeFlowerSpike_Cards_LOD1": 12
+ },
+ "colliders": {
+  "OrangeFlowerSpike_Body_COL": 168
+ },
+ "wind": {
+  "OrangeFlowerSpike_LOD0": {
+   "bend_m": 0.08,
+   "flutter_m": 0.04
+  }
+ },
+ "cards": {
+  "views": 6,
+  "atlas": 512,
+  "triangles": 12,
+  "size_m": [
+   0.41,
+   0.9
+  ],
+  "covered": 0.243,
+  "normal_x_left_right": [
+   -0.585,
+   0.593
+  ]
+ }
+}
